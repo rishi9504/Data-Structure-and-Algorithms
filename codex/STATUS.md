@@ -1,10 +1,10 @@
 # Build status
 
-Planning pack created; no implementation phases have run.
+Phase 00 discovery is complete on branch `feature/python-code-visualizer`. The detailed findings and decisions are in [docs/discovery.md](../docs/discovery.md). No app code or study content has been changed yet.
 
 | Phase | Status | Evidence |
 | --- | --- | --- |
-| 00-discovery | Not started | — |
+| 00-discovery | Complete | `docs/discovery.md`; inspected both repositories and canonical metadata |
 | 01-scaffold | Not started | — |
 | 02-catalog | Not started | — |
 | 03-map | Not started | — |
@@ -15,6 +15,7 @@ Planning pack created; no implementation phases have run.
 | 08-verification-release | Not started | — |
 
 ## Missing inputs
-- Both source URLs supplied; dedicated source is https://github.com/rishi9504/Leetcode.
+
 - Fresh source hyperlink inventory (phase 02).
-- Observed layouts and acceptance evidence for both repositories (phase 00/05).
+- Exact Python runtime coverage for every artifact; begin with function-style Python solutions and basic JSON inputs.
+- Verifiable submission verdicts are not present in the inspected repo metadata; acceptance remains unknown.
