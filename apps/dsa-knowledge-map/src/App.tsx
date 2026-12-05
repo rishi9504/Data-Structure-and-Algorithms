@@ -21,8 +21,6 @@ type WorkerReply =
   | { type: "complete"; payload: RunPayload }
   | { type: "fatal"; message: string };
 
-const patterns = [{ label: "Hashing", count: 1, hint: "Map and lookup patterns" }];
-
 function pretty(value: unknown) {
   if (typeof value === "string") return value;
   return JSON.stringify(value, null, 2) ?? String(value);
@@ -46,6 +44,8 @@ function collectionFrom(locals: Record<string, unknown>, kind: "array" | "map") 
 
 function App() {
   const [problem, setProblem] = useState(problems[0]);
+  const [activePattern, setActivePattern] = useState("All");
+  const [search, setSearch] = useState("");
   const [code, setCode] = useState(problem.code);
   const [input, setInput] = useState(problem.input);
   const [mode, setMode] = useState<"leetcode" | "script">("leetcode");
@@ -57,6 +57,25 @@ function App() {
   const [playing, setPlaying] = useState(false);
   const workerRef = useRef<Worker | null>(null);
   const timeoutRef = useRef<number | undefined>(undefined);
+
+  const patterns = useMemo(() => {
+    const counts = new Map<string, number>();
+    problems.forEach((item) => {
+      new Set([item.pattern, ...item.secondaryPatterns]).forEach((label) => {
+        counts.set(label, (counts.get(label) ?? 0) + 1);
+      });
+    });
+    return Array.from(counts, ([label, count]) => ({ label, count, hint: "Problems using this pattern" }))
+      .sort((a, b) => a.label.localeCompare(b.label));
+  }, []);
+  const visibleProblems = useMemo(() => {
+    const query = search.trim().toLowerCase();
+    return problems.filter((item) => {
+      const matchesPattern = activePattern === "All" || item.pattern === activePattern || item.secondaryPatterns.includes(activePattern);
+      const matchesSearch = !query || [item.leetcodeId, item.title, item.slug].join(" ").toLowerCase().includes(query);
+      return matchesPattern && matchesSearch;
+    });
+  }, [activePattern, search]);
 
   const activeEvent = trace[step];
   const locals = activeEvent?.locals ?? {};
@@ -122,7 +141,8 @@ function App() {
           code,
           mode,
           inputJson: input,
-          methodName: problem.methodName
+          methodName: problem.methodName,
+          className: problem.className
         });
       } else if (reply.type === "started") {
         if (timeoutRef.current) window.clearTimeout(timeoutRef.current);
@@ -154,6 +174,8 @@ function App() {
 
   function chooseProblem(item: Problem) {
     setProblem(item);
+    setActivePattern(item.pattern);
+    setMode(item.canInvoke ? "leetcode" : "script");
     setCode(item.code);
     setInput(item.input);
     setResult(null);
@@ -179,23 +201,28 @@ function App() {
         <div className="sidebar-section-label">LIBRARY</div>
         <button className="nav-link active">
           <span className="nav-icon">▦</span> Problem library
-          <span className="nav-count">1</span>
+          <span className="nav-count">{problems.length}</span>
         </button>
 
-        <div className="sidebar-section-label problem-list-label">PROBLEMS</div>
-        {problems.map((item) => (
-          <button className={item.id === problem.id ? "problem-link selected-problem" : "problem-link"} key={item.id} onClick={() => chooseProblem(item)}>
-            <span>{String(item.leetcodeId).padStart(4, "0")}</span>{item.title}
-          </button>
-        ))}
         <div className="sidebar-section-label pattern-label">PATTERNS</div>
+        <button className={activePattern === "All" ? "pattern-link active-pattern" : "pattern-link"} onClick={() => setActivePattern("All")}>
+          <span className="pattern-dot" /><span>All patterns</span><span className="nav-count">{problems.length}</span>
+        </button>
         {patterns.map((pattern) => (
-          <button className="pattern-link" key={pattern.label} title={pattern.hint}>
-            <span className="pattern-dot" />
-            <span>{pattern.label}</span>
-            <span className="nav-count">{pattern.count}</span>
+          <button className={activePattern === pattern.label ? "pattern-link active-pattern" : "pattern-link"} key={pattern.label} title={pattern.hint} onClick={() => setActivePattern(pattern.label)}>
+            <span className="pattern-dot" /><span>{pattern.label}</span><span className="nav-count">{pattern.count}</span>
           </button>
         ))}
+        <div className="sidebar-section-label problem-list-label">PROBLEMS</div>
+        <input className="problem-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search problems…" aria-label="Search problems" />
+        <div className="problem-list">
+          {visibleProblems.map((item) => (
+            <button className={item.id === problem.id ? "problem-link selected-problem" : "problem-link"} key={item.id} onClick={() => chooseProblem(item)}>
+              <span>{String(item.leetcodeId).padStart(4, "0")}</span>{item.title}
+            </button>
+          ))}
+          {!visibleProblems.length && <div className="no-problems">No matching problems</div>}
+        </div>
 
         <div className="sidebar-spacer" />
         <div className="repo-card">
@@ -232,6 +259,7 @@ function App() {
                 <span className="difficulty">{problem.difficulty}</span>
                 <span className="tag">{problem.pattern}</span>
                 <span className="tag muted-tag">{problem.variant}</span>
+                {problem.topics.slice(0, 3).map((topic) => <span className="tag topic-tag" key={topic}>{topic}</span>)}
               </div>
               <p>{problem.explanation}</p>
             </div>
@@ -242,7 +270,7 @@ function App() {
                 <span className="runtime-pill"><i /> Python in browser</span>
               </div>
               <div className="mode-switch" role="tablist" aria-label="Execution mode">
-                <button className={mode === "leetcode" ? "selected" : ""} onClick={() => setMode("leetcode")}>
+                <button className={mode === "leetcode" ? "selected" : ""} onClick={() => setMode("leetcode")} disabled={!problem.canInvoke} title={problem.canInvoke ? "Call the saved Solution method" : "This artifact does not match the standard Solution method harness"}>
                   LeetCode method
                 </button>
                 <button className={mode === "script" ? "selected" : ""} onClick={() => setMode("script")}>

@@ -1,24 +1,24 @@
-# Python code-visualizer pilot
+# Python code visualizer
 
-This is a focused addition to the DSA Knowledge Map plan. It does not replace the knowledge map or the two-repository ingestion policy.
+This feature extends the DSA Knowledge Map. The app remains in the Data-Structure-and-Algorithms repository, and the dedicated LeetCode repository stays read-only.
 
-## First vertical slice
+## Implemented pilot
 
-- App location remains `apps/dsa-knowledge-map/`.
-- Seed the pilot with the real Two Sum artifact and its existing revision metadata.
-- Show a pattern group and the problem's difficulty, topic, target pattern, and source link.
-- Support LeetCode-method mode with JSON arguments and generic script mode with standard output.
-- Run Python in a module Web Worker using a pinned stable Pyodide runtime; cap execution time and trace events.
-- Display code-line stepping, locals, an array view, a dictionary view, and the return/output.
-- Keep the source LeetCode repository read-only. Any code edits remain browser-local.
-- Keep the UI responsive on tablet and phone.
+- A catalogue snapshot with 504 unique Python solution records, chosen by canonical slug and pinned to a LeetCode source commit.
+- Pattern navigation and search over the imported catalogue; topics and difficulty appear on each problem.
+- Two Sum as the first working example, with the saved source code and JSON method arguments.
+- A Python script mode for complete snippets.
+- A generic line trace with local variables, array and dictionary views, and return/output.
+- Python runs in a module Web Worker through a pinned stable Pyodide runtime. Execution is capped by a timeout and a 500-event trace limit.
+- Code edits are local to the browser.
 
 ## Next increments
 
-1. Ingestion: generate a validated catalogue from canonical metadata plus `REVISION.md` and `solution.py`; key by verified LeetCode ID and slug.
-2. Pattern navigation: load all verified Python solutions and expose existing pattern/topic filters; preserve multiple patterns without duplicate problem counts.
-3. Visual renderers: add sliding-window/two-pointer overlays, linked-list node pointers, tree and graph traversal state, and DP table/memo views.
-4. Harnesses: add common `ListNode` and `TreeNode` builders, then support design-problem operation streams.
-5. Progress and release: keep learning status independent from code availability; add local progress export/import, then deploy only when explicitly requested.
+1. Run and validate the catalogue refresh script; add import reports for unsupported-language, custom-harness, and unresolved records.
+2. Improve filtering with difficulty and topic filters; add curated examples and test inputs.
+3. Add purpose-built renderers for two pointers and sliding windows, linked lists, trees, graphs, recursion, and dynamic programming.
+4. Add common ListNode and TreeNode input builders, then support design-problem operation streams.
+5. Add local revision progress and export/import. Keep code availability separate from self-reported learning status.
+6. Verify the production build and key interactions, then deploy only when explicitly requested.
 
-A generic trace remains available for every supported Python snippet. A specialized renderer is selected by explicit problem metadata or user choice; do not infer algorithm semantics from variable names alone.
+A generic execution trace remains the fallback. Specialized views use explicit metadata or user choice; do not infer algorithm behavior from variable names alone.

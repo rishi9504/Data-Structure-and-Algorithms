@@ -1,23 +1,28 @@
 # DSA Code Walkthrough
 
-A first code-visualization slice inside the DSA Knowledge Map app. It loads the Two Sum Python solution and lets you run it with a JSON argument list, step through Python line events, and inspect the array, hash map, variables, and return value.
+A categorized Python code visualizer inside the DSA Knowledge Map. The checked-in catalogue has 504 unique Python solution records from a pinned snapshot of the dedicated LeetCode repository.
 
 ## Run locally
 
-```bash
-npm install
-npm run dev
-```
+From this directory, install dependencies and start Vite:
 
-The Python runtime is loaded from the pinned Pyodide stable CDN release in a module Web Worker. The first run needs an internet connection. User code runs in the browser worker; it is not sent to an app server.
+    npm install
+    npm run dev
 
-## Current scope
+To refresh the read-only LeetCode snapshot, run:
 
-- One imported LeetCode problem: Two Sum.
-- LeetCode method mode calls `Solution().twoSum(*arguments)`; enter arguments as a JSON array, for example `[[2, 7, 11, 15], 9]`.
-- Python script mode runs a complete top-level script and captures standard output.
-- Trace captures line events and a capped snapshot of common Python values.
-- This is a visualization pilot, not a complete Python debugger. It does not yet support all LeetCode harness types, imports, or design-problem classes.
-- Repo import, category expansion, tree/graph/DP visual renderers, persistence, and deployment remain later phases.
+    python scripts/sync_leetcode_catalog.py
 
-Saved LeetCode code is linked to its source and is never written back by this app.
+The importer uses canonical slugs, keeps one record per problem, filters to Python code, and writes the new catalogue atomically. It does not change the LeetCode repository.
+
+The Python runtime loads from a pinned stable Pyodide CDN release in a module Web Worker. The first run needs an internet connection. User code runs in the browser worker and is not sent to an app server.
+
+## Current capabilities
+
+- Browse and search the imported Python solutions by pattern, title, slug, or LeetCode ID.
+- Filter by primary and secondary pattern labels, with topic and difficulty shown on each problem.
+- Run a conventional Solution class method with JSON arguments, or run a complete Python script.
+- Step through Python line events and inspect locals, arrays, dictionaries, and return/output.
+- Edit the displayed code locally in the browser. Changes are not written to either source repository.
+
+This is an early visualizer: specialized tree, graph, linked-list, and dynamic-programming views; LeetCode input builders; durable progress; and deployment remain future work. Some imported solutions use unsupported packages or custom design-class harnesses and may not run in LeetCode method mode.
