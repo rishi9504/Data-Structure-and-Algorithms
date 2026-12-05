@@ -1,11 +1,11 @@
 # Build status
 
-Phase 00 discovery is complete on branch \`feature/python-code-visualizer\`. Findings and decisions are documented in [docs/discovery.md](../docs/discovery.md). A focused Two Sum visualization pilot has been scaffolded; it has not been built or run in this workspace.
+Phase 00 discovery is complete on branch `feature/python-code-visualizer`. Findings and decisions are documented in [docs/discovery.md](../docs/discovery.md). A focused Two Sum visualization pilot has been scaffolded; it has not been built or run in this workspace.
 
 | Phase | Status | Evidence |
 | --- | --- | --- |
-| 00-discovery | Complete | \`docs/discovery.md\`; both repositories inspected |
-| 01-scaffold | In progress | \`apps/dsa-knowledge-map/\` initial React/Vite app |
+| 00-discovery | Complete | `docs/discovery.md`; both repositories inspected |
+| 01-scaffold | In progress | `apps/dsa-knowledge-map/` initial React/Vite app |
 | 02-catalog | Not started | Pilot currently has one local fixture |
 | 03-map | Not started | — |
 | 04-teaching | Not started | — |
@@ -13,7 +13,7 @@ Phase 00 discovery is complete on branch \`feature/python-code-visualizer\`. Fin
 | 06-progress | Not started | — |
 | 07-integration | Not started | — |
 | 08-verification-release | Not started | — |
-| 09-code-visualizer | Pilot scaffolded | \`codex/09-code-visualizer.md\`; Two Sum UI and worker |
+| 09-code-visualizer | Pilot scaffolded | `codex/09-code-visualizer.md`; Two Sum UI and worker |
 
 ## Missing inputs and limits
 
