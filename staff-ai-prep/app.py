@@ -12,7 +12,7 @@ app.secret_key = os.environ["SECRET_KEY"]
 if len(app.secret_key) < 32:
     raise RuntimeError("SECRET_KEY must be at least 32 characters")
 app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SECURE=os.getenv("COOKIE_SECURE","1")=="1", SESSION_COOKIE_SAMESITE="Lax", MAX_CONTENT_LENGTH=4*1024*1024, PERMANENT_SESSION_LIFETIME=86400*7)
-app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1)
+app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_for=1)
 DB = Path(os.getenv("DB_PATH", str(ROOT / "data" / "prep.db")))
 DB.parent.mkdir(parents=True, exist_ok=True)
 
@@ -36,7 +36,7 @@ with db() as c:
 @click.password_option(confirmation_prompt=True)
 def add_user(username,password):
     username=username.strip().lower()
-    if not username or len(username)>64 or len(password)<12:
+    if not username or len(username)>64 or not 12<=len(password)<=256:
         raise click.ClickException("Use a username up to 64 characters and password of at least 12 characters.")
     try:
         with db() as c:
@@ -49,7 +49,7 @@ def add_user(username,password):
 @click.argument("username")
 @click.password_option(confirmation_prompt=True)
 def reset_password(username,password):
-    if len(password)<12: raise click.ClickException("Use at least 12 characters.")
+    if not 12<=len(password)<=256: raise click.ClickException("Use 12 to 256 characters.")
     with db() as c:
         if not c.execute("UPDATE users SET password_hash=? WHERE username=?",(generate_password_hash(password),username.strip().lower())).rowcount:
             raise click.ClickException("Unknown user.")
@@ -145,6 +145,7 @@ def index():
     safe=json.dumps(boot,ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     adapter='const BOOT='+safe+';\n'+(ROOT/"state-adapter.js").read_text()
     page=page[:start]+adapter+"\n"+page[end:]
+    page=page.replace("new Date().toISOString().slice(0,10)", "(new Date(Date.now()-new Date().getTimezoneOffset()*60000)).toISOString().slice(0,10)")
     page=page.replace("</head>",'<link rel="stylesheet" href="/assets/upgrade.css"></head>',1)
     page=page.replace("</body>",'<script src="/assets/curriculum.js"></script><script src="/assets/upgrade.js"></script></body>',1)
     return Response(page,mimetype="text/html")
