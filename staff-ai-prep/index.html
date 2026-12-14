@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senior to Staff AI Engineer: 90-Day Prep Plan</title>
+<style>
+:root{color-scheme:light;--bg:#f6f1e7;--card:#fffdf8;--ink:#201c17;--mute:#6b6257;--line:#e5dccb;--code:#2f5d50;--des:#b45309;--beh:#7c3a6b;--acc:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+header{padding:18px 28px;border-bottom:1px solid var(--line);display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:var(--card);position:sticky;top:0;z-index:10}
+header h1{font-size:21px}
+header .sub{color:var(--mute);font-size:13px}
+.hdr-prog{margin-left:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.pbar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;min-width:120px}
+.pbar>i{display:block;height:100%;background:var(--acc);border-radius:6px;transition:width .3s}
+.pill-prog{font-size:12px;color:var(--mute)}
+.pill-prog b{color:var(--ink);font-size:14px}
+nav.tabs{display:flex;gap:4px;padding:10px 28px 0;background:var(--card);border-bottom:1px solid var(--line)}
+nav.tabs button{border:0;background:none;padding:9px 14px;font:600 14px inherit;color:var(--mute);cursor:pointer;border-bottom:3px solid transparent}
+nav.tabs button.on{color:var(--ink);border-color:var(--acc)}
+.layout{display:grid;grid-template-columns:290px 1fr;gap:0;min-height:calc(100vh - 120px)}
+aside{border-right:1px solid var(--line);padding:16px 14px;overflow:auto;max-height:calc(100vh - 120px);position:sticky;top:120px;align-self:start}
+aside .ph{font:700 11px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:16px 6px 8px}
+.wbtn{display:block;width:100%;text-align:left;border:1px solid transparent;background:none;padding:8px 10px;border-radius:9px;cursor:pointer;font:inherit;color:var(--ink)}
+.wbtn:hover{background:#efe7d6}
+.wbtn.on{background:#fff;border-color:var(--line);box-shadow:0 1px 0 var(--line)}
+.wbtn .wt{font-size:13px;font-weight:600}
+.wbtn .wm{font-size:11px;color:var(--mute);display:flex;justify-content:space-between;gap:8px;margin-top:3px}
+.wbtn .pbar{height:4px;margin-top:5px;min-width:0}
+main{padding:24px 32px 60px;max-width:1080px}
+.weekhead{margin-bottom:18px}
+.weekhead .kick{font:700 11px inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.weekhead h2{font-size:28px;margin:4px 0 6px}
+.weekhead p{margin:0;color:var(--mute);max-width:70ch}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 20px}
+.dbtn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 12px;cursor:pointer;font:600 13px inherit;color:var(--ink);position:relative}
+.dbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dbtn.done::after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:#16a34a}
+.dbtn.today{outline:2px solid var(--acc);outline-offset:1px}
+.dayhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.dayhead h3{font-size:20px}
+.dayhead .dd{color:var(--mute);font-size:13px}
+.grid{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;border-top:4px solid var(--tc)}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.card .tr{font:700 11px inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--tc)}
+.card .mins{font-size:12px;color:var(--mute)}
+.card h4{margin:6px 0 4px;font:700 17px Georgia,serif}
+.card .note{color:#4a4238;margin:0 0 10px}
+.items{list-style:none;margin:0 0 10px;padding:0}
+.items li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px dashed var(--line)}
+.items input{margin-top:4px;width:17px;height:17px;accent-color:var(--tc);flex:none;cursor:pointer}
+.items label{cursor:pointer;flex:1}
+.items li.done label{color:var(--mute);text-decoration:line-through}
+.dif{font:700 10px inherit;padding:2px 6px;border-radius:5px;margin-left:6px;vertical-align:1px}
+.dif.E{background:#dcfce7;color:#166534}.dif.M{background:#fef3c7;color:#92400e}.dif.H{background:#fee2e2;color:#991b1b}
+.res{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;gap:6px;align-items:center;text-decoration:none;font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px}
+.chip:hover{border-color:var(--tc,var(--ink));background:#faf6ec}
+.k{font:700 10px inherit;text-transform:uppercase;letter-spacing:.05em;color:#fff;padding:2px 5px;border-radius:4px}
+.k.read{background:#3b6ea5}.k.watch{background:#b91c1c}.k.visual{background:#0f766e}.k.book{background:#6d4c1f}.k.practice{background:#4d7c0f}
+.resh{font:700 11px inherit;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:8px 0 6px}
+.nav2{display:flex;justify-content:space-between;margin-top:18px}
+.btn{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:10px;cursor:pointer;font:600 13px inherit;color:var(--ink)}
+.btn:hover{background:#efe7d6}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.primary:hover{background:#9a3412}
+.heat{display:grid;grid-template-columns:repeat(15,1fr);gap:5px;max-width:720px;margin:12px 0 24px}
+.cell{aspect-ratio:1;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:10px;color:var(--mute);display:flex;align-items:center;justify-content:center}
+.cell[data-p="1"]{background:#bbf7d0}.cell[data-p="2"]{background:#4ade80;color:#064e3b}.cell[data-p="3"]{background:#16a34a;color:#fff}
+.phases{display:grid;gap:12px;margin:12px 0 26px}
+.phase{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pc);border-radius:12px;padding:14px 18px}
+.phase h3{font-size:18px}.phase .w{font-size:12px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0 24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;border-top:4px solid var(--tc)}
+.stat .n{font:700 26px Georgia,serif}.stat .l{font-size:12px;color:var(--mute)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px;align-items:center}
+.filters input{padding:8px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;min-width:220px;background:#fff}
+.reslist{display:grid;gap:8px}
+.ritem{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none}
+.ritem:hover{background:#faf6ec}
+.ritem .rw{margin-left:auto;font-size:11px;color:var(--mute);white-space:nowrap}
+.prose{max-width:74ch}
+.prose h3{margin:26px 0 8px;font-size:20px}
+.prose p,.prose li{color:#3a342b}
+.prose .callout{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 16px;margin:14px 0}
+.setup{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.setup input[type=date]{padding:5px 8px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.net{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#fff}
+.net i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#16a34a;margin-right:6px}
+body.offline .net i{background:#f59e0b}
+body.offline .chip,body.offline .ritem{opacity:.5}
+details.nt{border:1px solid var(--line);border-radius:10px;background:#fff;margin:8px 0 10px}
+details.nt>summary{cursor:pointer;padding:8px 12px;font-weight:600;font-size:13.5px;color:var(--tc)}
+details.nt .nb{padding:2px 14px 12px}
+.nb h5{margin:10px 0 4px;font:700 11px inherit;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.nb p{margin:2px 0}.nb ul{margin:4px 0 4px 18px;padding:0}.nb li{margin:2px 0}
+pre{background:#1f2420;color:#e8f0ea;border-radius:10px;padding:12px 14px;overflow:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;margin:6px 0}
+.flag{border:0;background:none;cursor:pointer;font-size:15px;color:#c9bfae;padding:0 4px;flex:none}
+.flag.on{color:#dc2626}
+.fnote{display:block;width:100%;margin-top:6px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font:13px inherit;background:#fffaf0;min-height:44px;resize:vertical}
+.rsec{margin:22px 0 8px;display:flex;align-items:baseline;gap:10px}
+.rsec h3{font-size:21px}
+.rsec span{color:var(--mute);font-size:13px}
+.rcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--tc);border-radius:12px;padding:12px 16px;margin:10px 0}
+.rcard h4{margin:0 0 2px;font:700 16px Georgia,serif}
+.rcard .src{font-size:12px;color:var(--mute)}
+.empty{background:#fff7ed;border:1px dashed #fdba74;border-radius:12px;padding:16px;color:#7c4a14}
+.maps{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;overflow:auto}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.seg button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+@media print{.noprint{display:none!important}pre{white-space:pre-wrap}details.nt{break-inside:avoid}}
+@media(max-width:860px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}main{padding:18px}header{position:static}}
+@media print{header,nav,aside,.nav2,.days{display:none}.layout{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Senior to Staff AI Engineer</h1>
+    <div class="sub">90-day prep: LeetCode (Python) + System Design + Behavioral · ~2.5 hrs/day</div>
+  </div>
+  <div class="hdr-prog">
+    <span class="net" id="net"></span>
+    <div class="setup">Start date <input type="date" id="start"> <button class="btn" id="todayBtn">Jump to today</button></div>
+    <div><div class="pill-prog"><b id="pctAll">0%</b> complete</div><div class="pbar"><i id="barAll" style="width:0"></i></div></div>
+  </div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<div id="app"></div>
+
+<script>
+/* ===== Resource helpers ===== */
+const R=(t,u,k="read")=>({t,u,k});
+const V=(t,u)=>R(t,u,"visual");
+const B=(t,u)=>R(t,u,"book");
+const P=(t,u)=>R(t,u,"practice");
+const Y=(t,q)=>R(t,"https://www.youtube.com/results?search_query="+encodeURIComponent(q),"watch");
+
+const NEETROAD=P("NeetCode Roadmap (visual map of every pattern)","https://neetcode.io/roadmap");
+const NEET150=P("NeetCode 150 problem list (your main problem set)","https://neetcode.io/practice");
+const BIGO=V("Big-O Cheat Sheet","https://www.bigocheatsheet.com/");
+const VISUALGO=V("VisuAlgo - animated data structures & algorithms","https://visualgo.net/en");
+const USFCA=V("USFCA Data Structure Visualizations","https://www.cs.usfca.edu/~galles/visualization/Algorithms.html");
+const PYCOLL=R("Python docs: collections (deque, Counter, defaultdict)","https://docs.python.org/3/library/collections.html");
+const PYHEAP=R("Python docs: heapq","https://docs.python.org/3/library/heapq.html");
+const PYBIS=R("Python docs: bisect","https://docs.python.org/3/library/bisect.html");
+const PYTUTOR=V("Python Tutor - step through code visually","https://pythontutor.com/visualize.html");
+const MIT6006=R("MIT 6.006 Intro to Algorithms (free lectures)","https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/");
+
+const HI_INTRO=R("Hello Interview: system design delivery framework","https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction");
+const SDP=R("System Design Primer (GitHub)","https://github.com/donnemartin/system-design-primer");
+const DDIA=B("Designing Data-Intensive Applications (Kleppmann)","https://dataintensive.net/");
+const BYTEBYTE=(q)=>Y("ByteByteGo video: "+q,"ByteByteGo "+q);
+const JEFF=R("Latency numbers every engineer should know","https://gist.github.com/jboner/2841832");
+const AWSBL=R("AWS Builders' Library (real-world distributed systems)","https://aws.amazon.com/builders-library/");
+const SRE=R("Google SRE Book: Service Level Objectives","https://sre.google/sre-book/service-level-objectives/");
+const JALAMMAR=V("The Illustrated Transformer (Jay Alammar)","https://jalammar.github.io/illustrated-transformer/");
+const VLLM=R("vLLM: PagedAttention & fast LLM serving","https://blog.vllm.ai/2023/06/20/vllm.html");
+const KARPATHY_INTRO=Y("Andrej Karpathy: Intro to Large Language Models","Andrej Karpathy Intro to Large Language Models 1 hour talk");
+const KARPATHY_GPT=Y("Andrej Karpathy: Let's build GPT from scratch","Andrej Karpathy Let's build GPT from scratch in code");
+const AGENTS=R("Anthropic: Building effective agents","https://www.anthropic.com/engineering/building-effective-agents");
+const WENG_AGENT=R("Lilian Weng: LLM Powered Autonomous Agents","https://lilianweng.github.io/posts/2023-06-23-agent/");
+const EY_PATTERNS=R("Eugene Yan: Patterns for building LLM-based systems","https://eugeneyan.com/writing/llm-patterns/");
+const HAMEL=R("Hamel Husain: Your AI product needs evals","https://hamel.dev/blog/posts/evals/");
+const CHIP_PLATFORM=R("Chip Huyen: Building a generative AI platform","https://huyenchip.com/2024/07/25/genai-platform.html");
+const CHIP_BOOK=B("Chip Huyen: AI Engineering (O'Reilly)","https://www.oreilly.com/library/view/ai-engineering/9781098166298/");
+const CHIP_MLSD=R("Chip Huyen: ML systems design notes","https://github.com/chiphuyen/machine-learning-systems-design");
+const OWASP_LLM=R("OWASP Top 10 for LLM Applications","https://genai.owasp.org/llm-top-10/");
+const PINE_CHUNK=R("Pinecone: Chunking strategies for LLM apps","https://www.pinecone.io/learn/chunking-strategies/");
+const PINE_HNSW=V("Pinecone: HNSW explained","https://www.pinecone.io/learn/series/faiss/hnsw/");
+const RAFT=V("Raft consensus - interactive visualization","https://raft.github.io/");
+const RAFT2=V("The Secret Lives of Data: Raft walkthrough","http://thesecretlivesofdata.com/raft/");
+const JEPSEN=V("Jepsen: consistency models map","https://jepsen.io/consistency");
+const DYNAMO=R("Amazon Dynamo paper","https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf");
+const STRIPE_IDEM=R("Stripe: Designing robust APIs with idempotency","https://stripe.com/blog/idempotency");
+const AWS_RETRY=R("AWS: Timeouts, retries, and backoff with jitter","https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/");
+const FOWLER_ES=R("Martin Fowler: Event Sourcing","https://martinfowler.com/eaaDev/EventSourcing.html");
+const FOWLER_CQRS=R("Martin Fowler: CQRS","https://martinfowler.com/bliki/CQRS.html");
+const GDOCS=R("Design Docs at Google","https://www.industrialempathy.com/posts/design-docs-at-google/");
+const OXIDE_RFD=R("Oxide RFD 1: the RFD process","https://rfd.shared.oxide.computer/rfd/0001");
+const ADR=R("Architecture Decision Records (ADR)","https://adr.github.io/");
+const KAFKA=R("Apache Kafka intro","https://kafka.apache.org/intro");
+
+const STAFFENG=R("StaffEng.com home (guides + real Staff stories)","https://staffeng.com/");
+const STAFF_DOES=R("StaffEng: What do Staff engineers actually do?","https://staffeng.com/guides/what-do-staff-engineers-actually-do");
+const STAFF_ARCH=R("StaffEng: Staff archetypes","https://staffeng.com/guides/staff-archetypes");
+const STAFF_STORIES=R("StaffEng: Staff engineer interviews/stories","https://staffeng.com/stories");
+const STAFFPATH=B("The Staff Engineer's Path (Tanya Reilly)","https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/");
+const AMZN_LP=R("Amazon Leadership Principles","https://www.amazon.jobs/content/en/our-workplace/leadership-principles");
+const LEVELS=R("Levels.fyi (level mapping & comp)","https://www.levels.fyi/");
+const SWEG=B("Software Engineering at Google (free book)","https://abseil.io/resources/swe-book");
+const NEGOT=R("Haseeb Qureshi: Ten rules for negotiating a job offer","https://haseebq.com/my-ten-rules-for-negotiating-a-job-offer/");
+const STAR=Y("Video: STAR method for behavioral interviews","STAR method behavioral interview answer examples");
+const STAFF_BEH=Y("Video: Staff engineer behavioral interview","staff engineer behavioral interview questions answers");
+const MOCKS=[R("interviewing.io (anonymous mocks with real engineers)","https://interviewing.io/"),R("Pramp (free peer mocks)","https://www.pramp.com/"),R("Hello Interview (AI + expert mocks)","https://www.hellointerview.com/")];
+
+/* ===== Day constructors ===== */
+// code day: h = concept title, n = plain-English concept note, p = problems "Name|slug|E/M/H", r = learn resources
+const c=(h,n,p,r=[])=>({h,n,p:p.map(s=>{const[a,b,d]=s.split("|");return{n:a,s:b,d}}),r});
+const d=(h,n,r=[])=>({h,n,r});
+const b=(h,n,r=[])=>({h,n,r});
+
+const WEEKS=[];
+const wk=(phase,title,goal,code,des,beh)=>WEEKS.push({phase,title,goal,code,des,beh});
+
+/* ============ WEEK 1 ============ */
+wk(0,"Arrays, hashing, two pointers, stacks","Learn how to think in Big-O and get fluent with Python's core tools. Goal: solve Easy problems without peeking.",
+[
+ c("Big-O and the Python toolkit","Big-O describes how runtime grows as input grows. Learn list, dict, set, deque, Counter. A dict/set lookup is O(1) on average; this one fact solves half of all interview problems.",["Contains Duplicate|contains-duplicate|E","Valid Anagram|valid-anagram|E","Two Sum|two-sum|E"],[BIGO,NEETROAD,PYCOLL,Y("Big O notation for beginners (full explanation)","Big O notation explained for beginners")]),
+ c("Hash maps in practice","Pattern: trade memory for speed. Store what you've seen in a dict so you never re-scan the array. Say the brute force first, then the optimization.",["Group Anagrams|group-anagrams|M","Top K Frequent Elements|top-k-frequent-elements|M","Product of Array Except Self|product-of-array-except-self|M"],[V("VisuAlgo: Hash Table","https://visualgo.net/en/hashtable"),Y("Hash tables explained for beginners","hash table data structure explained python")]),
+ c("Prefix sums and sets","Pattern: precompute running totals or use a set to answer 'have I seen / what is nearby' in O(1).",["Valid Sudoku|valid-sudoku|M","Longest Consecutive Sequence|longest-consecutive-sequence|M","Majority Element|majority-element|E"],[NEET150]),
+ c("Two pointers","Two indices walking an array (often from both ends of a sorted array). Replaces nested loops with one pass: O(n^2) becomes O(n).",["Valid Palindrome|valid-palindrome|E","Two Sum II - Input Array Is Sorted|two-sum-ii-input-array-is-sorted|M","3Sum|3sum|M"],[Y("Two pointers technique explained","two pointers technique leetcode explained neetcode")]),
+ c("Two pointers, part 2","Same idea: decide which pointer to move by asking 'which move can only improve the answer?'",["Container With Most Water|container-with-most-water|M","Move Zeroes|move-zeroes|E","Remove Duplicates from Sorted Array|remove-duplicates-from-sorted-array|E"]),
+ c("Stacks","Last-in-first-out. Use when you need to 'remember the most recent unresolved thing' (brackets, next greater element). Python: a list with append/pop.",["Valid Parentheses|valid-parentheses|E","Min Stack|min-stack|M","Daily Temperatures|daily-temperatures|M"],[Y("Stack data structure and monotonic stack","monotonic stack explained leetcode")]),
+ c("Week 1 review day","Redo your 2 hardest problems from scratch with no notes, then add them to your Struggle Log (a doc with problem, pattern, mistake, fix). Repeat them in 3 days.",["Evaluate Reverse Polish Notation|evaluate-reverse-polish-notation|M","Trapping Rain Water (stretch)|trapping-rain-water|H"],[PYTUTOR]),
+],
+[
+ d("The system design interview framework","Read the delivery framework (requirements, API, data model, high-level design, deep dives). Output: write the 5 steps from memory on one page.",[HI_INTRO,Y("How to approach system design interviews","system design interview framework how to approach")]),
+ d("Networking: HTTP, DNS, TCP, CDN","Understand what happens when you type a URL. Output: draw the request path from browser to server and back.",[BYTEBYTE("What happens when you type a URL"),SDP]),
+ d("Load balancers and reverse proxies","Learn L4 vs L7, round robin vs least connections, health checks. Output: one paragraph on when you'd add a load balancer and what could go wrong.",[BYTEBYTE("load balancing algorithms"),SDP]),
+ d("Caching","Cache-aside, write-through, write-back, TTL, eviction (LRU), cache stampede. Output: list 3 things you'd cache in a chat app and the invalidation strategy.",[BYTEBYTE("caching strategies"),SDP]),
+ d("Databases: SQL vs NoSQL, indexes","B-tree indexes, ACID, when document/key-value/wide-column stores fit. Output: a table comparing Postgres, DynamoDB, Cassandra, MongoDB.",[DDIA,BYTEBYTE("SQL vs NoSQL database choice")]),
+ d("Back-of-envelope estimation","Memorize powers of two and latency numbers. Output: estimate storage and QPS for 100M daily users posting 2 photos.",[JEFF,Y("Back of the envelope estimation system design","back of the envelope estimation system design interview")]),
+ d("Review + mini design: Pastebin","Design a Pastebin using the framework (30 min), then compare against a reference solution. Note every gap.",[SDP]),
+],
+[
+ b("What does a Staff engineer actually do?","Read the StaffEng intro guide. Output: 5 bullets on how Staff differs from Senior in scope, influence and ambiguity.",[STAFF_DOES,STAFFENG]),
+ b("The four Staff archetypes","Tech Lead, Architect, Solver, Right Hand. Output: which archetype are you today and which do your target roles want?",[STAFF_ARCH]),
+ b("The STAR method (and why Staff stories differ)","Situation, Task, Action, Result. Staff answers emphasize scope, ambiguity, influence and measurable org impact. Output: rewrite one old answer in STAR.",[STAR,STAFF_BEH]),
+ b("Research the rubric","Pick 3-5 target companies. Read their values/leadership principles and note how they define the Staff bar.",[AMZN_LP,LEVELS]),
+ b("Career timeline","Output: a one-page timeline of every project from the last 5 years with team size, your role and outcome.",[]),
+ b("Project inventory","From the timeline, list 15 candidate stories. Mark any with cross-team scope, ambiguity, conflict, or measurable impact.",[]),
+ b("Pick your top 8","Select the 8 strongest stories. These become your story bank next week.",[STAFF_STORIES]),
+]);
+
+/* ============ WEEK 2 ============ */
+wk(0,"Stacks, sliding window, binary search","Three patterns that unlock a huge share of medium problems. Aim to recognize the pattern within 2 minutes.",
+[
+ c("Monotonic stack","A stack kept in sorted order lets you find 'next greater/smaller' in O(n). Draw the stack at every step on paper.",["Generate Parentheses|generate-parentheses|M","Car Fleet|car-fleet|M","Largest Rectangle in Histogram|largest-rectangle-in-histogram|H"],[Y("Monotonic stack pattern","monotonic stack leetcode pattern explained")]),
+ c("Sliding window (fixed and variable)","A window [l, r] moves across the array; expand r, shrink l when invalid. Avoids recomputing from scratch.",["Best Time to Buy and Sell Stock|best-time-to-buy-and-sell-stock|E","Longest Substring Without Repeating Characters|longest-substring-without-repeating-characters|M","Longest Repeating Character Replacement|longest-repeating-character-replacement|M"],[Y("Sliding window pattern explained","sliding window technique leetcode explained")]),
+ c("Sliding window, harder","Pair the window with a Counter or deque. Use a deque for 'max in window'.",["Permutation in String|permutation-in-string|M","Minimum Window Substring|minimum-window-substring|H","Sliding Window Maximum|sliding-window-maximum|H"]),
+ c("Binary search","Halve the search space each step: O(log n). Works on any monotonic condition, not only sorted arrays. Pick one template and stick to it.",["Binary Search|binary-search|E","Search a 2D Matrix|search-a-2d-matrix|M","Koko Eating Bananas|koko-eating-bananas|M"],[V("VisuAlgo: binary search","https://visualgo.net/en/bst"),Y("Binary search on answer","binary search leetcode template explained"),R("LeetCode Explore: Binary Search card","https://leetcode.com/explore/learn/card/binary-search/"),PYBIS]),
+ c("Binary search on rotated arrays and answers","Ask: 'which half is sorted?' and 'is this answer feasible?'",["Find Minimum in Rotated Sorted Array|find-minimum-in-rotated-sorted-array|M","Search in Rotated Sorted Array|search-in-rotated-sorted-array|M","Time Based Key-Value Store|time-based-key-value-store|M"]),
+ c("Binary search, harder","Binary search on a partition, plus peak finding.",["Median of Two Sorted Arrays|median-of-two-sorted-arrays|H","Find Peak Element|find-peak-element|M","Sqrt(x)|sqrtx|E"]),
+ c("Week 2 review + timed mini mock","Set a 45-minute timer. Solve two unseen mediums while talking out loud as if to an interviewer. Update your Struggle Log.",["Subarray Sum Equals K|subarray-sum-equals-k|M","Minimum Size Subarray Sum|minimum-size-subarray-sum|M"]),
+],
+[
+ d("Replication and sharding","Leader/follower replication, sync vs async, sharding keys and hot shards. Output: explain how you'd shard a users table.",[BYTEBYTE("database sharding and replication"),DDIA]),
+ d("Consistency models and CAP","CAP, PACELC, strong vs eventual consistency. Output: pick a consistency level for 3 features (bank balance, like count, chat message).",[JEPSEN,BYTEBYTE("CAP theorem")]),
+ d("Message queues and Kafka","Queues vs logs, partitions, consumer groups, at-least-once delivery. Output: draw an order-processing pipeline with a queue.",[KAFKA,BYTEBYTE("Kafka explained")]),
+ d("API design: REST, gRPC, GraphQL, idempotency","Learn pagination, versioning, idempotency keys. Output: design the API for a ride-booking endpoint.",[STRIPE_IDEM,BYTEBYTE("REST vs GraphQL vs gRPC")]),
+ d("Rate limiting","Token bucket, leaky bucket, sliding window. Output: pseudocode for a token bucket and where it lives in the architecture.",[BYTEBYTE("rate limiter design"),SDP]),
+ d("Consistent hashing","Why adding a node shouldn't remap everything; virtual nodes. Output: sketch the ring with 3 nodes and add a 4th.",[Y("Consistent hashing explained","consistent hashing explained system design"),DYNAMO]),
+ d("Mock design: URL shortener","45-minute timer. Use the framework. Compare to a reference after; list gaps in a Design Journal.",[HI_INTRO]),
+],
+[
+ b("Story 1: Technical leadership across teams","Write it in STAR with numbers. Include what you did that someone with only Senior scope would not.",[STAR]),
+ b("Story 2: Navigating ambiguity","A time the problem was undefined. Highlight how you framed it and aligned others.",[]),
+ b("Story 3: Disagreement and conflict","How you disagreed, listened, and landed a decision. Avoid blaming; show the process.",[]),
+ b("Story 4: Failure or a mistake","Own it. Spend half the answer on what you changed afterwards.",[]),
+ b("Story 5: Mentoring and raising the bar","How you grew others or improved team practices. Add a measurable result.",[]),
+ b("Story 6: Influence without authority","A time you changed what other teams did without being their manager.",[STAFFPATH]),
+ b("Say your stories out loud","Record a voice memo of stories 1-3 (2-3 min each). Listen back and cut filler.",[]),
+]);
+
+/* ============ WEEK 3 ============ */
+wk(1,"Linked lists and binary trees","Pointer manipulation and recursion. Draw boxes and arrows for every problem.",
+[
+ c("Linked lists: reverse, merge, cycle","A linked list is nodes each pointing to the next. Master 'prev/curr' pointer juggling and fast/slow pointers.",["Reverse Linked List|reverse-linked-list|E","Merge Two Sorted Lists|merge-two-sorted-lists|E","Linked List Cycle|linked-list-cycle|E"],[V("VisuAlgo: Linked List","https://visualgo.net/en/list"),Y("Linked list for beginners","linked list leetcode explained neetcode")]),
+ c("Linked lists: fast/slow and dummy nodes","A dummy head node removes edge cases. Fast/slow finds the middle and the Nth-from-end.",["Reorder List|reorder-list|M","Remove Nth Node From End of List|remove-nth-node-from-end-of-list|M","Add Two Numbers|add-two-numbers|M"]),
+ c("Linked lists and design","Combine a hash map with a linked list: this is how LRU caches work, and is a very common interview question.",["Copy List with Random Pointer|copy-list-with-random-pointer|M","Find the Duplicate Number|find-the-duplicate-number|M","LRU Cache|lru-cache|M"]),
+ c("Linked lists, harder","Divide and conquer plus careful pointer work.",["Merge k Sorted Lists|merge-k-sorted-lists|H","Reverse Nodes in k-Group|reverse-nodes-in-k-group|H","Middle of the Linked List|middle-of-the-linked-list|E"]),
+ c("Binary trees and DFS recursion","A tree is a recursive structure: solve for a node by trusting the answer for its children. Learn the base case first.",["Invert Binary Tree|invert-binary-tree|E","Maximum Depth of Binary Tree|maximum-depth-of-binary-tree|E","Diameter of Binary Tree|diameter-of-binary-tree|E"],[V("VisuAlgo: Binary Search Tree","https://visualgo.net/en/bst"),Y("Tree traversals (preorder, inorder, postorder)","binary tree traversal explained inorder preorder postorder")]),
+ c("Tree comparison problems","Return a value from each recursive call (height, equality) and combine at the parent.",["Balanced Binary Tree|balanced-binary-tree|E","Same Tree|same-tree|E","Subtree of Another Tree|subtree-of-another-tree|E"]),
+ c("Week 3 review + BFS on trees","BFS uses a queue and processes level by level. Redo two problems from your Struggle Log first.",["Lowest Common Ancestor of a Binary Search Tree|lowest-common-ancestor-of-a-binary-search-tree|M","Binary Tree Level Order Traversal|binary-tree-level-order-traversal|M"]),
+],
+[
+ d("Seminal design 1: Key-value store","Read about Dynamo-style stores (partitioning, replication, quorum). Output: design a distributed KV store with N, R, W values.",[DYNAMO,BYTEBYTE("design a key value store")]),
+ d("Design a news feed","Fan-out on write vs read, celebrity problem, ranking hooks. Output: diagram plus tradeoff table.",[BYTEBYTE("news feed system design"),SDP]),
+ d("Design a chat system","WebSockets, message ordering, delivery receipts, presence. Output: diagram plus message flow for a group chat.",[BYTEBYTE("design WhatsApp chat system")]),
+ d("Design a notification system","Priorities, templates, retries, dedup, user preferences. Output: pipeline diagram with failure handling.",[BYTEBYTE("notification system design")]),
+ d("Design search typeahead","Tries, precomputed top-K, sampling logs. Output: how you'd keep suggestions fresh yet cheap.",[BYTEBYTE("typeahead autocomplete design")]),
+ d("Design file upload / object storage","Chunked uploads, resumability, dedup, metadata vs blobs, CDN. Output: diagram of upload and download paths.",[BYTEBYTE("design Dropbox Google Drive")]),
+ d("Mock design: rate limiter service","45 minutes. Record yourself and listen back for rambling or skipped steps.",[HI_INTRO]),
+],
+[
+ b("Story 7: Hard tradeoff with incomplete data","What options existed, what you chose and why, what happened.",[]),
+ b("Story 8: Driving a technical strategy","A time you set direction for multiple quarters or teams. Staff interviewers love this.",[STAFF_STORIES]),
+ b("Story 9: Difficult teammate or underperformance","Show empathy, directness and outcome.",[]),
+ b("Story 10: Business and customer impact","Link technical work to revenue, cost, reliability or user outcomes with numbers.",[]),
+ b("Story 11: Production incident ownership","Detection, mitigation, root cause, systemic fix.",[SRE]),
+ b("Story 12: Pushing back on leadership","A time you said no (or 'not like that') and how you stayed credible.",[]),
+ b("Practice aloud","Tell 3 stories to a friend or a recorder with a 3-minute timer each.",[]),
+]);
+
+/* ============ WEEK 4 ============ */
+wk(1,"Trees, BSTs, tries and heaps","Finish trees and learn two data structures that make 'top K' and 'prefix' problems easy.",
+[
+ c("Tree DFS/BFS with state","Pass information down (max so far) and bring values up (height, sum).",["Binary Tree Right Side View|binary-tree-right-side-view|M","Count Good Nodes in Binary Tree|count-good-nodes-in-binary-tree|M","Validate Binary Search Tree|validate-binary-search-tree|M"]),
+ c("BST properties and tree construction","In-order traversal of a BST is sorted. Preorder+inorder uniquely identifies a tree.",["Kth Smallest Element in a BST|kth-smallest-element-in-a-bst|M","Construct Binary Tree from Preorder and Inorder Traversal|construct-binary-tree-from-preorder-and-inorder-traversal|M","Binary Tree Maximum Path Sum|binary-tree-maximum-path-sum|H"]),
+ c("Tree serialization and ancestors","Serialization = pick a traversal and mark nulls. LCA: split on which subtree contains each target.",["Serialize and Deserialize Binary Tree|serialize-and-deserialize-binary-tree|H","Lowest Common Ancestor of a Binary Tree|lowest-common-ancestor-of-a-binary-tree|M","Path Sum|path-sum|E"]),
+ c("Tries","A prefix tree: each node is a character. Gives O(length) lookups for prefix queries (autocomplete, dictionary search).",["Implement Trie (Prefix Tree)|implement-trie-prefix-tree|M","Design Add and Search Words Data Structure|design-add-and-search-words-data-structure|M","Word Search II|word-search-ii|H"],[V("USFCA Trie visualization","https://www.cs.usfca.edu/~galles/visualization/Trie.html"),Y("Trie data structure explained","trie data structure explained leetcode")]),
+ c("Heaps and priority queues","A heap gives you the min (or max) in O(1) and inserts in O(log n). Python's heapq is a min-heap; negate values for a max-heap.",["Kth Largest Element in a Stream|kth-largest-element-in-a-stream|E","Last Stone Weight|last-stone-weight|E","K Closest Points to Origin|k-closest-points-to-origin|M"],[V("VisuAlgo: Heap","https://visualgo.net/en/heap"),PYHEAP,Y("Heap / priority queue explained","heap priority queue explained python heapq")]),
+ c("Heaps, applied","Top-K and 'two heaps' for running medians.",["Kth Largest Element in an Array|kth-largest-element-in-an-array|M","Task Scheduler|task-scheduler|M","Find Median from Data Stream|find-median-from-data-stream|H"]),
+ c("Week 4 review + design problem","Redo Struggle Log problems, then do one design question end to end.",["Design Twitter|design-twitter|M","Top K Frequent Words|top-k-frequent-words|M"]),
+],
+[
+ d("Replication and consensus (Raft)","Play with the Raft visualization until leader election and log replication make sense. Output: explain Raft to a rubber duck in 3 minutes.",[RAFT,RAFT2]),
+ d("Transactions and isolation levels","Read Committed, Snapshot, Serializable; write skew. Output: an example anomaly for each level.",[DDIA,BYTEBYTE("database isolation levels")]),
+ d("Idempotency, retries, exactly-once","Why 'exactly once' is really at-least-once plus idempotency. Output: design a payment-submit flow safe against duplicates.",[STRIPE_IDEM,AWS_RETRY]),
+ d("Event sourcing and CQRS","Store changes as events; build read models. Output: when would you NOT use this? List 3 costs.",[FOWLER_ES,FOWLER_CQRS]),
+ d("Batch vs stream processing","MapReduce/Spark vs Flink/Kafka Streams; windowing; late data. Output: pick a tool for three use cases.",[BYTEBYTE("batch vs stream processing"),DDIA]),
+ d("Observability and SLOs","Metrics, logs, traces; SLI/SLO/error budgets. Output: define SLOs for an API you own.",[SRE]),
+ d("Mock design: distributed job scheduler","45 minutes. Cover scheduling, retries, leases, and exactly-once concerns.",[AWSBL]),
+],
+[
+ b("Your 'Why Staff?' narrative","Write 150 words: why you want Staff scope, and the evidence you already operate at that level.",[STAFF_DOES]),
+ b("Technical vision and strategy","Read how Staff engineers set direction. Output: one example of a strategy doc you wrote or could write.",[R("Will Larson's blog (engineering strategy posts)","https://lethain.com/")]),
+ b("Sponsorship and networking","How to find sponsors, how to represent your work upward. Output: list 3 senior people who'd vouch for you.",[STAFFPATH]),
+ b("Writing as leverage","Staff engineers influence through documents. Output: collect your 3 best docs/RFCs and note the outcome of each.",[GDOCS]),
+ b("Quantify everything","Add numbers to your top 8 stories: latency, cost, adoption, hours saved, incidents avoided.",[]),
+ b("Scope check","For each story, state team count, user count, duration and what changed afterwards.",[]),
+ b("First mock behavioral","Have a friend (or an AI mock) ask you 6 behavioral questions. Take notes on every stumble.",MOCKS),
+]);
+
+/* ============ WEEK 5 ============ */
+wk(1,"Backtracking and graphs","Systematically explore choices (backtracking) and connected structures (graphs).",
+[
+ c("Backtracking basics","Build a solution step by step; undo the last choice when stuck. Draw the decision tree before coding.",["Subsets|subsets|M","Combination Sum|combination-sum|M","Permutations|permutations|M"],[Y("Backtracking explained with decision trees","backtracking explained decision tree leetcode")]),
+ c("Backtracking with duplicates","Sort first and skip equal siblings to avoid duplicate results.",["Subsets II|subsets-ii|M","Combination Sum II|combination-sum-ii|M","Palindrome Partitioning|palindrome-partitioning|M"]),
+ c("Backtracking on grids and boards","Mark visited, recurse, unmark. Prune early.",["Letter Combinations of a Phone Number|letter-combinations-of-a-phone-number|M","Word Search|word-search|M","N-Queens|n-queens|H"]),
+ c("Graphs: DFS and BFS on grids","Treat a grid as a graph: each cell has up to 4 neighbors. DFS counts regions; BFS finds shortest paths in unweighted graphs.",["Number of Islands|number-of-islands|M","Max Area of Island|max-area-of-island|M","Clone Graph|clone-graph|M"],[V("VisuAlgo: Graph traversal","https://visualgo.net/en/dfsbfs"),Y("Graph algorithms for beginners (William Fiset)","William Fiset graph theory algorithms playlist")]),
+ c("Multi-source BFS and boundary DFS","Start BFS from all sources at once. Flood-fill from the border inward.",["Pacific Atlantic Water Flow|pacific-atlantic-water-flow|M","Surrounded Regions|surrounded-regions|M","Rotting Oranges|rotting-oranges|M"]),
+ c("Topological sort","Order tasks with dependencies (a DAG). Use Kahn's algorithm (BFS with indegrees) or DFS with cycle detection.",["01 Matrix|01-matrix|M","Course Schedule|course-schedule|M","Course Schedule II|course-schedule-ii|M"],[Y("Topological sort explained","topological sort kahn's algorithm explained")]),
+ c("Week 5 review + union find","Union-Find tracks connected groups with near O(1) merges.",["Redundant Connection|redundant-connection|M","Number of Provinces|number-of-provinces|M"],[V("VisuAlgo: Union-Find","https://visualgo.net/en/ufds"),Y("Union find explained","union find disjoint set explained")]),
+],
+[
+ d("From LLM basics to serving: prefill vs decode","Learn how a transformer generates tokens, why decode is memory-bound, and what a KV cache is. Output: explain why long prompts are slow to start and long outputs are slow to finish.",[KARPATHY_INTRO,JALAMMAR]),
+ d("LLM serving: batching and vLLM","Static vs continuous batching, PagedAttention. Output: a latency vs throughput tradeoff diagram.",[VLLM,Y("vLLM PagedAttention explained","vLLM PagedAttention explained continuous batching")]),
+ d("GPUs, quantization, cost","Know memory math (params x bytes), why quantization helps, tokens per second per GPU. Output: estimate GPUs needed for 70B model at 100 QPS.",[Y("LLM inference optimization quantization","LLM inference optimization quantization GPU memory explained"),CHIP_BOOK]),
+ d("Embeddings and vector databases","Embeddings, cosine similarity, ANN indexes (HNSW, IVF). Output: when exact search beats ANN and vice versa.",[PINE_HNSW,Y("Vector databases explained","vector database explained embeddings HNSW")]),
+ d("RAG architecture","Ingest, chunk, embed, retrieve, rerank, generate. Output: diagram of a RAG pipeline with where it fails.",[EY_PATTERNS,CHIP_PLATFORM]),
+ d("Chunking, hybrid search, reranking","BM25 + vectors, cross-encoder rerankers, metadata filters. Output: chunking strategy for PDFs vs code vs chat logs.",[PINE_CHUNK]),
+ d("Mock design: enterprise RAG chatbot","45 minutes. Cover ACL-aware retrieval, freshness, eval, cost, and failure modes.",[HI_INTRO,CHIP_PLATFORM]),
+],
+[
+ b("Metrics polish","Pick your 4 best stories and make the Result sentence crisp, with a number and a time frame.",[]),
+ b("Organization-wide decision story","Prepare: 'Tell me about a technical decision that impacted multiple teams.'",[]),
+ b("Scale-up your stories","For each story, ask: what would this look like at 3x the scope? Interviewers probe for that level.",[]),
+ b("AI-specific story: quality regression or hallucination","Describe detection, mitigation, root cause, and guardrails you added.",[HAMEL]),
+ b("AI-specific story: driving adoption","How you got teams to adopt an AI approach or platform; handling skepticism.",[]),
+ b("Timed practice: 5 questions","Answer 5 random questions in 2 minutes each. Review your recording.",[STAFF_BEH]),
+ b("Rest and review","Skim your story bank. Fix gaps. Take the evening off.",[]),
+]);
+
+/* ============ WEEK 6 ============ */
+wk(1,"Advanced graphs and intro to dynamic programming","Weighted shortest paths, then DP: breaking a big problem into remembered subproblems.",
+[
+ c("Shortest paths: Dijkstra and BFS variants","Dijkstra = BFS with a heap, for graphs with non-negative weights. Learn when plain BFS is enough.",["Word Ladder|word-ladder|H","Network Delay Time|network-delay-time|M","Cheapest Flights Within K Stops|cheapest-flights-within-k-stops|M"],[V("VisuAlgo: Shortest paths","https://visualgo.net/en/sssp"),Y("Dijkstra's algorithm explained","Dijkstra's algorithm explained step by step")]),
+ c("Minimum spanning tree and Euler paths","Connect all nodes at minimum cost (Kruskal/Prim). Euler paths visit every edge once.",["Path With Minimum Effort|path-with-minimum-effort|M","Min Cost to Connect All Points|min-cost-to-connect-all-points|M","Reconstruct Itinerary|reconstruct-itinerary|H"]),
+ c("Graph mix","Bipartite checks, union-find merges, hard grid search.",["Swim in Rising Water|swim-in-rising-water|H","Accounts Merge|accounts-merge|M","Is Graph Bipartite?|is-graph-bipartite|M"]),
+ c("1-D dynamic programming","DP = recursion + memoization. Steps: define the state, write the recurrence, set base cases, then optionally convert to a table. Start with 'what is the answer for n?'",["Climbing Stairs|climbing-stairs|E","Min Cost Climbing Stairs|min-cost-climbing-stairs|E","House Robber|house-robber|M"],[Y("Dynamic programming for beginners (freeCodeCamp)","Dynamic Programming Learn to Solve Algorithmic Problems freeCodeCamp"),Y("Dynamic programming patterns","NeetCode dynamic programming 1D explained")]),
+ c("1-D DP: strings and circular arrays","State is often 'best answer ending at index i'.",["House Robber II|house-robber-ii|M","Longest Palindromic Substring|longest-palindromic-substring|M","Palindromic Substrings|palindromic-substrings|M"]),
+ c("1-D DP: counting and optimization","Counting ways vs minimizing/maximizing: same skeleton, different combine step.",["Decode Ways|decode-ways|M","Coin Change|coin-change|M","Maximum Product Subarray|maximum-product-subarray|M"]),
+ c("Week 6 review + DP checkpoint","Without notes, write the recurrence for each of the 3 DP problems you found hardest.",["Word Break|word-break|M","Longest Increasing Subsequence|longest-increasing-subsequence|M"]),
+],
+[
+ d("LLM evaluation","Offline eval sets, LLM-as-judge pitfalls, online A/B, human review. Output: an eval plan for a customer-support bot.",[HAMEL,EY_PATTERNS]),
+ d("Agents and tool use","Workflows vs agents, tool calling, planning loops, failure handling. Output: sketch an agent with 3 tools and guardrails.",[AGENTS,WENG_AGENT]),
+ d("Guardrails, safety and prompt injection","Input/output filters, least-privilege tools, injection defenses. Output: threat model for an agent with email access.",[OWASP_LLM]),
+ d("Prompting vs RAG vs fine-tuning","When each is the right tool; LoRA basics; cost and maintenance. Output: a decision flowchart.",[Y("Fine-tuning vs RAG","fine tuning vs RAG vs prompt engineering when to use"),CHIP_BOOK]),
+ d("ML platform: features, training, serving","Feature stores, training pipelines, model registry, shadow deploys. Output: draw an end-to-end ML platform.",[CHIP_MLSD,BYTEBYTE("machine learning system design")]),
+ d("Monitoring, drift and experimentation","Data/concept drift, canary rollout, A/B pitfalls. Output: a monitoring dashboard spec for an LLM feature.",[SRE,CHIP_MLSD]),
+ d("Mock design: LLM gateway","Multi-provider routing, caching, rate limits, budgets, observability, fallback. 45 minutes.",[CHIP_PLATFORM]),
+],
+[
+ b("Cross-team influence","Prepare: 'How do you get buy-in from teams you don't control?' Use a real example.",[STAFFPATH]),
+ b("Disagreeing with senior leadership","Prepare: 'Tell me about a time you disagreed with a VP or director.'",[]),
+ b("Tech debt vs features","Prepare: how you decide what to invest in and how you communicate tradeoffs.",[]),
+ b("Deciding what to work on","Staff engineers choose their own problems. Explain your prioritization framework.",[STAFF_DOES]),
+ b("Building consensus on a contentious design","Walk through a design review where opinions clashed.",[GDOCS]),
+ b("Sponsoring and growing others","Examples of people you promoted, unblocked or coached.",[]),
+ b("Mock behavioral #2","Full 45-minute mock with feedback.",MOCKS),
+]);
+
+/* ============ WEEK 7 ============ */
+wk(2,"Dynamic programming deep dive and greedy","2-D DP and greedy strategies. This is the hardest week for most people; use the Struggle Log.",
+[
+ c("Knapsack-style DP","Each item: take it or skip it. State: (index, remaining capacity).",["Partition Equal Subset Sum|partition-equal-subset-sum|M","Target Sum|target-sum|M","Coin Change II|coin-change-ii|M"]),
+ c("2-D DP: grids and sequences","State has two indices (i, j). Fill the table row by row. LCS is the template.",["Unique Paths|unique-paths|M","Longest Common Subsequence|longest-common-subsequence|M","Best Time to Buy and Sell Stock with Cooldown|best-time-to-buy-and-sell-stock-with-cooldown|M"],[Y("2D dynamic programming explained","NeetCode 2D dynamic programming explained LCS")]),
+ c("2-D DP: strings","Edit distance and friends: match, insert, delete, replace.",["Edit Distance|edit-distance|M","Interleaving String|interleaving-string|M","Distinct Subsequences|distinct-subsequences|H"]),
+ c("DP stretch day","Pick any 2 you can handle; skip the third without guilt. Focus on writing the recurrence.",["Longest Increasing Path in a Matrix|longest-increasing-path-in-a-matrix|H","Burst Balloons|burst-balloons|H","Regular Expression Matching|regular-expression-matching|H"]),
+ c("Greedy","Make the locally best choice and prove it never hurts. Often sort first.",["Maximum Subarray|maximum-subarray|M","Jump Game|jump-game|M","Jump Game II|jump-game-ii|M"],[Y("Greedy algorithms explained","greedy algorithm explained leetcode patterns")]),
+ c("Greedy, continued","Reason about intervals, counts, and what can be deferred.",["Gas Station|gas-station|M","Hand of Straights|hand-of-straights|M","Partition Labels|partition-labels|M"]),
+ c("Week 7 review","Redo 3 DP problems and 1 greedy problem with a timer.",["Valid Parenthesis String|valid-parenthesis-string|M","Candy|candy|H"]),
+],
+[
+ d("Recommendation systems","Candidate generation, ranking, re-ranking, cold start, feedback loops. Output: two-stage architecture diagram.",[BYTEBYTE("recommendation system design"),CHIP_MLSD]),
+ d("Search ranking","Query understanding, retrieval, learning-to-rank, evaluation metrics (NDCG). Output: pipeline for a marketplace search.",[BYTEBYTE("search ranking system design")]),
+ d("Ads / click prediction","Real-time bidding, calibration, feature freshness. Output: describe training vs serving skew and a fix.",[CHIP_MLSD]),
+ d("Fraud and anomaly detection","Rules + ML, latency budgets, label delay, human review queues. Output: architecture with a feedback loop.",[BYTEBYTE("fraud detection system design")]),
+ d("Content moderation","Multi-stage classifiers, escalation, appeals, policy versioning. Output: pipeline with precision/recall tradeoffs.",[]),
+ d("Semantic caching and cost control for LLM apps","Prompt caching, response caching, model routing, token budgets. Output: cost-reduction plan with estimated savings.",[CHIP_PLATFORM]),
+ d("Mock design: personalized recommendations","45 minutes, ML-heavy. Include metrics and experimentation.",[CHIP_MLSD]),
+],
+[
+ b("Cross-functional partnership","Prepare stories on working with PM, design, legal, security, data science.",[]),
+ b("Ambiguity in AI work","Uncertain model quality, shifting requirements. How do you de-risk and decide?",[HAMEL]),
+ b("Responsible AI and ethics","A time you raised a safety, bias, privacy or compliance concern and what changed.",[OWASP_LLM]),
+ b("Build vs buy","How you evaluated vendors/open-source/in-house for models or tooling.",[]),
+ b("Cost vs quality tradeoffs","A story on trading model quality for latency or spend; include numbers.",[]),
+ b("Handling a project that went badly","Re-planning, communication upward, and recovery.",[]),
+ b("Mock behavioral #3","With a friend; ask for blunt feedback on clarity and level.",MOCKS),
+]);
+
+/* ============ WEEK 8 ============ */
+wk(2,"Intervals, math, bits and design problems","Fill the remaining pattern gaps and practice 'implement this data structure' questions.",
+[
+ c("Intervals","Sort by start, then sweep. Track the current end.",["Insert Interval|insert-interval|M","Merge Intervals|merge-intervals|M","Non-overlapping Intervals|non-overlapping-intervals|M"],[Y("Interval problems pattern","merge intervals pattern leetcode explained")]),
+ c("Intervals, harder","Sweep line, events and heaps.",["Car Pooling|car-pooling|M","My Calendar I|my-calendar-i|M","Minimum Interval to Include Each Query|minimum-interval-to-include-each-query|H"]),
+ c("Matrix manipulation","Think in layers and indices. Use in-place tricks carefully.",["Rotate Image|rotate-image|M","Spiral Matrix|spiral-matrix|M","Set Matrix Zeroes|set-matrix-zeroes|M"]),
+ c("Math and number tricks","Cycle detection, fast exponentiation, string arithmetic.",["Happy Number|happy-number|E","Pow(x, n)|powx-n|M","Multiply Strings|multiply-strings|M"]),
+ c("Bit manipulation","XOR cancels pairs; n & (n-1) clears the lowest set bit.",["Single Number|single-number|E","Number of 1 Bits|number-of-1-bits|E","Counting Bits|counting-bits|E","Missing Number|missing-number|E"],[Y("Bit manipulation for coding interviews","bit manipulation tricks coding interview explained")]),
+ c("Data structure design","Combine hash maps, lists, and heaps to hit O(1) operations.",["Design HashMap|design-hashmap|E","Insert Delete GetRandom O(1)|insert-delete-getrandom-o1|M","LFU Cache|lfu-cache|H"]),
+ c("Week 8 timed mock","Pick 2 unseen mediums at random from NeetCode 150. 50 minutes. Talk through your thinking, test with examples, state complexity.",["Pick 2 random unseen mediums|"+"neetcode-150|M"],[NEET150]),
+],
+[
+ d("Trade-off thinking","Practice stating options, criteria and a recommendation. Output: a 1-page tradeoff matrix for 'SQL vs NoSQL for X'.",[SWEG]),
+ d("Design docs, RFCs, ADRs","Learn the structure of a good design doc and decision record. Output: outline a design doc for a past project.",[GDOCS,OXIDE_RFD,ADR]),
+ d("Availability, multi-region and disaster recovery","RTO/RPO, active-active vs active-passive. Output: DR plan for a chat service.",[AWSBL,BYTEBYTE("multi region architecture")]),
+ d("Security, privacy and multi-tenancy","AuthN/Z, tenant isolation, encryption, PII handling, audit logs. Output: add a security section to a past design.",[OWASP_LLM,SDP]),
+ d("Cost and capacity planning","Cost per request, autoscaling, reserved vs spot. Output: cost model for an LLM feature at 1M requests/day.",[CHIP_PLATFORM]),
+ d("Build vs buy and migrations","Strangler pattern, dual writes, backfills, rollbacks. Output: migration plan from monolith DB to sharded DB.",[Y("Strangler fig pattern migration","strangler fig pattern migration explained")]),
+ d("Mock design: Google Drive","Include sync, conflicts, sharing permissions. 45 minutes.",[BYTEBYTE("design Google Drive")]),
+],
+[
+ b("Pick 5 target companies","Make a table: values, level names, what they look for at Staff, 3 stories to emphasize.",[LEVELS,AMZN_LP]),
+ b("Tailor stories to each company","Map your top 8 stories to each company's values.",[]),
+ b("Questions to ask interviewers","Prepare 8 sharp questions about scope, tech strategy, and how Staff impact is evaluated.",[]),
+ b("Why this company? Why now?","Write 3 distinct answers for your top companies.",[]),
+ b("Level calibration","Understand the Senior vs Staff leveling in your targets. Where might you be down-leveled and how do you pre-empt that?",[LEVELS,STAFF_ARCH]),
+ b("Mock behavioral #4","Focus on company-specific rubric.",MOCKS),
+ b("Weekly rest and notes review","Skim notes, update Struggle Log and Story Bank.",[]),
+]);
+
+/* ============ WEEK 9 ============ */
+wk(2,"AI-flavored coding rounds","Staff AI loops often include practical coding: implement attention, a tokenizer, sampling, retrieval, a rate limiter. This is where you differentiate.",
+[
+ c("Implement attention from scratch","Write scaled dot-product attention and multi-head attention in NumPy (no frameworks). Verify shapes by hand.",["Longest Common Prefix|longest-common-prefix|E"],[KARPATHY_GPT,JALAMMAR,P("Practice: write softmax(QK^T/sqrt(d))V in NumPy","https://jalammar.github.io/illustrated-transformer/")]),
+ c("Implement a BPE tokenizer","Understand merges, vocab, encode/decode. Read minbpe, then write your own in 60 lines.",["Implement Trie (revisit)|implement-trie-prefix-tree|M"],[R("karpathy/minbpe (reference code)","https://github.com/karpathy/minbpe"),Y("Karpathy: Let's build the GPT Tokenizer","Andrej Karpathy Let's build the GPT Tokenizer")]),
+ c("Sampling: temperature, top-k, top-p, beam search","Implement each over a logits array. Know what each does to diversity.",["Top K Frequent Words|top-k-frequent-words|M"],[Y("LLM decoding strategies explained","LLM sampling temperature top-k top-p beam search explained")]),
+ c("Embedding search and k-means","Cosine similarity, brute-force kNN, then k-means from scratch in NumPy.",["Find K Closest Elements|find-k-closest-elements|M","K Closest Points to Origin (redo)|k-closest-points-to-origin|M"],[Y("k-means from scratch","k-means clustering from scratch numpy")]),
+ c("Concurrency, rate limiting, retries","Write a token-bucket limiter, async batcher, and retry-with-backoff in Python asyncio.",["Design Underground System|design-underground-system|M","Time Based Key-Value Store (redo)|time-based-key-value-store|M"],[R("Python docs: asyncio","https://docs.python.org/3/library/asyncio.html"),AWS_RETRY]),
+ c("Streaming and text pipelines","Chunk text with overlap, merge sorted streams, parse streamed JSON tokens.",["Merge k Sorted Lists (redo)|merge-k-sorted-lists|H","Basic Calculator II|basic-calculator-ii|M"]),
+ c("Week 9 review","Re-implement one thing from memory (attention or sampling) in 30 minutes. Notes: where did you hesitate?",["Pick 1 unseen medium|neetcode-150|M"],[NEET150]),
+],
+[
+ d("Design an agentic coding assistant","Context management, tool execution sandbox, plan/act loop, evals. 45 minutes.",[AGENTS,WENG_AGENT]),
+ d("Design real-time voice AI","Streaming ASR, LLM, TTS; interruption handling; latency budgets. 45 minutes.",[Y("Real-time voice agent architecture","real time voice AI agent architecture streaming latency")]),
+ d("Design a document-processing pipeline","OCR, layout parsing, extraction, validation, human-in-the-loop. 45 minutes.",[CHIP_PLATFORM]),
+ d("Design a training data platform","Collection, labeling, versioning, quality, lineage. 45 minutes.",[CHIP_MLSD]),
+ d("Design an LLM evaluation platform","Datasets, runners, judges, regression tracking, dashboards. 45 minutes.",[HAMEL,EY_PATTERNS]),
+ d("Design prompt/config versioning platform","Immutable versions, rollout, rollback, audit, diffing. Use your own versioning RFD experience as a real reference.",[GDOCS]),
+ d("Mock design: full 45-minute AI system","Choose any from this week. Record yourself and score against the framework.",[HI_INTRO]),
+],
+[
+ b("Resume and LinkedIn for Staff","Rewrite bullets so each states scope, action, and measurable outcome.",[]),
+ b("'Tell me about yourself' (2 minutes)","Present, past, future arc aimed at Staff scope. Record and iterate.",[]),
+ b("Weakness and feedback question","Prepare an honest, non-cliche weakness with active steps.",[]),
+ b("Why are you leaving?","A positive, forward-looking answer.",[]),
+ b("Staff vs Senior: your own definition","Be ready to articulate the difference in your own words.",[STAFF_DOES]),
+ b("Mock behavioral #5","Run the full set: intro, 4 stories, questions for interviewer.",MOCKS),
+ b("Rest and reflect","What's improved since Day 1? Update your plan for the last 4 weeks.",[]),
+]);
+
+/* ============ WEEK 10 ============ */
+wk(3,"Mixed practice under pressure","Stop studying by topic. Problems arrive randomly like in a real interview.",
+[
+ c("Mixed set 1","Before coding, name the pattern aloud. Time limit: 25 min per medium.",["3Sum Closest|3sum-closest|M","Subarray Product Less Than K|subarray-product-less-than-k|M","Rotate Array|rotate-array|M"]),
+ c("Mixed set 2","Trees and linked structures.",["Binary Tree Zigzag Level Order Traversal|binary-tree-zigzag-level-order-traversal|M","Populating Next Right Pointers in Each Node|populating-next-right-pointers-in-each-node|M","Flatten Binary Tree to Linked List|flatten-binary-tree-to-linked-list|M"]),
+ c("Mixed set 3","Windows and counting.",["Fruit Into Baskets|fruit-into-baskets|M","Find All Anagrams in a String|find-all-anagrams-in-a-string|M","Subarrays with K Different Integers|subarrays-with-k-different-integers|H"]),
+ c("Mixed set 4","Graph shortest paths.",["Shortest Path in Binary Matrix|shortest-path-in-binary-matrix|M","Open the Lock|open-the-lock|M","Minimum Height Trees|minimum-height-trees|M"]),
+ c("Mixed set 5","DP on grids.",["Unique Paths II|unique-paths-ii|M","Minimum Path Sum|minimum-path-sum|M","Maximal Square|maximal-square|M"]),
+ c("Mixed set 6","Sorting and heaps.",["Sort Colors|sort-colors|M","Sort List|sort-list|M","Reorganize String|reorganize-string|M"]),
+ c("Mock coding round #1","60 minutes, two problems, think aloud. Use a friend, interviewing.io or Pramp.",["Pick 2 unseen mediums|neetcode-150|M"],MOCKS),
+],
+[
+ d("Mock: ChatGPT-like service","Streaming, conversation storage, safety, rate limits, scaling. 45 minutes.",[HI_INTRO]),
+ d("Mock: semantic search for company docs","Ingestion, ACLs, freshness, eval. 45 minutes.",[CHIP_PLATFORM]),
+ d("Mock: real-time fraud scoring","Latency budget, feature store, model serving, fallbacks. 45 minutes.",[CHIP_MLSD]),
+ d("Mock: AI code review bot","Repo context, diff understanding, noise control, feedback loop. 45 minutes.",[AGENTS]),
+ d("Mock: personalized recommendations","Revisit with improvements from week 7. 45 minutes.",[CHIP_MLSD]),
+ d("Mock: evaluation harness for LLM apps","Datasets, judges, CI integration. 45 minutes.",[HAMEL]),
+ d("Mock: experimentation platform","Assignment, exposure logging, metrics, stats pitfalls. 45 minutes.",[BYTEBYTE("A/B testing system design")]),
+],
+[
+ b("Mock behavioral with a peer","Ask them to interrupt and probe for impact, not just actions.",MOCKS),
+ b("Story gap analysis","Which themes lack a strong story? Fill the gap.",[]),
+ b("Handling follow-up probes","Practice 'what would you do differently?' and 'what did others disagree with?'",[]),
+ b("Concise answers","Cut every story to 2.5 minutes with a 15-second headline.",[]),
+ b("Behavioral mock with recording","Review for filler words and missing results.",MOCKS),
+ b("Leadership principles crosswalk","Map each story to 3 values/principles.",[AMZN_LP]),
+ b("Rest and reflect","Take a real break; consolidation matters.",[]),
+]);
+
+/* ============ WEEK 11 ============ */
+wk(3,"Mock interview month, part 1","Simulate the real loop. Each day trains stamina, not just skill.",
+[
+ c("Struggle Log redo day","Re-solve 5 problems from your Struggle Log in 20 minutes each, without looking at notes.",["Choose 5 from your Struggle Log|neetcode-150|M"]),
+ c("Mock A (timed)","Two unseen mediums, 45 minutes, narrate.",["Rotate List|rotate-list|M","Search a 2D Matrix II|search-a-2d-matrix-ii|M","Maximum Width of Binary Tree|maximum-width-of-binary-tree|M"]),
+ c("Stacks and monotonic mix","Retest earlier skills on new problems.",["Decode String|decode-string|M","Asteroid Collision|asteroid-collision|M","Online Stock Span|online-stock-span|M"]),
+ c("Hard stretch","Aim for a partial solution plus clear complexity discussion if you can't finish.",["Course Schedule III|course-schedule-iii|H","Longest Valid Parentheses|longest-valid-parentheses|H","Maximal Rectangle|maximal-rectangle|H"]),
+ c("Mock B (timed)","Interviewer-style: ask clarifying questions, state brute force, optimize, test.",["Pick 2 unseen mediums|neetcode-150|M"],MOCKS),
+ c("Hard redo day","Redo two hard problems from earlier weeks.",["Choose 2 hard problems|neetcode-150|H"]),
+ c("Light day","One easy refresh and one concept review. Preserve energy.",["Choose 1 easy and 1 medium|neetcode-150|E"]),
+],
+[
+ d("Review weak areas","Reread your Design Journal and pick the 3 weakest topics. Study them for 30 minutes then redo one design.",[SDP]),
+ d("Mock: Dropbox-style sync","Conflict resolution and chunking. 45 minutes.",[BYTEBYTE("design Dropbox")]),
+ d("Mock: ride matching","Geo indexing, matching, ETA, surge. 45 minutes.",[BYTEBYTE("design Uber")]),
+ d("Mock: video streaming","Encoding, CDN, adaptive bitrate. 45 minutes.",[BYTEBYTE("design YouTube Netflix")]),
+ d("Mock: multi-tenant AI assistant platform","Isolation, quotas, model routing, evals, data governance. 45 minutes.",[CHIP_PLATFORM]),
+ d("Mock: API gateway + distributed rate limiter","Consistency of counters, Redis, local+global limits. 45 minutes.",[AWSBL]),
+ d("Light review","Update your cheat sheet. No new topics.",[]),
+],
+[
+ b("Full behavioral mock #1","One hour. Ask for notes on level (Senior vs Staff).",MOCKS),
+ b("Strengthen weakest story","Rewrite with sharper stakes and your unique contribution.",[]),
+ b("'Tell me about a time' speed round","10 questions in 30 minutes.",[STAFF_BEH]),
+ b("Tough follow-ups","Rehearse answering challenges to your decisions without defensiveness.",[]),
+ b("Full behavioral mock #2","Another peer, different style.",MOCKS),
+ b("Prepare your questions list","Finalize 8 questions per company.",[]),
+ b("Rest","Take the evening off.",[]),
+]);
+
+/* ============ WEEK 12 ============ */
+wk(3,"Mock interview month, part 2","Increase difficulty and realism; practice recovering when stuck.",
+[
+ c("Design-class problems","Practice clean APIs and edge cases.",["Design Browser History|design-browser-history|M","Snapshot Array|snapshot-array|M","Design Circular Queue|design-circular-queue|M"]),
+ c("Graph mix","Retest BFS/DFS/topological/shortest path.",["Evaluate Division|evaluate-division|M","Snakes and Ladders|snakes-and-ladders|M","Verifying an Alien Dictionary|verifying-an-alien-dictionary|E"]),
+ c("DP mix","Retest DP recurrence writing.",["Perfect Squares|perfect-squares|M","Triangle|triangle|M","Out of Boundary Paths|out-of-boundary-paths|M"]),
+ c("Mock C (timed, new interviewer)","Use a different mock partner. Practice recovering when you get stuck.",["Pick 2 unseen mediums|neetcode-150|M"],MOCKS),
+ c("Heap and greedy mix","Retest priority queues.",["Reorganize String (redo)|reorganize-string|M","Furthest Building You Can Reach|furthest-building-you-can-reach|M","IPO|ipo|H"]),
+ c("Mock D (timed, full narration)","Treat this like the real thing. Camera on, whiteboard or plain editor.",["Pick 2 unseen mediums|neetcode-150|M"],MOCKS),
+ c("Light day","Skim your Struggle Log and pattern cheat sheet.",["One easy warm-up|neetcode-150|E"]),
+],
+[
+ d("Mock: ad click aggregator","Streaming aggregation, exactly-once, late events. 45 minutes.",[BYTEBYTE("ad click aggregator system design")]),
+ d("Mock: web crawler","Politeness, dedup, frontier, scale. 45 minutes.",[BYTEBYTE("web crawler system design")]),
+ d("Mock: payment system","Idempotency, ledger, reconciliation. 45 minutes.",[STRIPE_IDEM]),
+ d("Mock: LLM fine-tuning platform","Data prep, job scheduling, GPU quotas, registry, eval gate. 45 minutes.",[CHIP_PLATFORM]),
+ d("Mock: collaborative editor","CRDT vs OT, presence, versioning and history. 45 minutes.",[Y("CRDT vs operational transform","CRDT vs operational transform collaborative editing explained")]),
+ d("Full-length mock with a human","45 minutes plus feedback. Ask what Staff-level signals you missed.",MOCKS),
+ d("Rest","No new content.",[]),
+],
+[
+ b("Behavioral mock #3 (new partner)","Ask them to score Staff signals: scope, influence, ambiguity, judgment.",MOCKS),
+ b("Polish 'Tell me about yourself'","Under 2 minutes, sharp and confident.",[]),
+ b("Handle curveballs","Practice answering questions you didn't prepare for by mapping to nearest story.",[]),
+ b("Behavioral mock #4","Back-to-back with a system design mock to simulate stamina.",MOCKS),
+ b("Review feedback themes","List recurring comments from all mocks; fix top 3.",[]),
+ b("Negotiation basics","Learn leverage, competing offers, and how not to anchor yourself.",[NEGOT,LEVELS]),
+ b("Rest","Reflect on progress. You're close.",[]),
+]);
+
+/* ============ WEEK 13 (6 days) ============ */
+wk(4,"Taper and confidence","Stop learning new material. Consolidate, sleep, and show up sharp.",
+[
+ c("Pattern cheat sheet","Write one page: pattern, when to use, template, example problem. Review it twice.",["Choose 1 problem per pattern|neetcode-150|M"],[NEETROAD]),
+ c("Mock E","One last timed mock. Focus on communication and testing.",["Pick 2 unseen mediums|neetcode-150|M"],MOCKS),
+ c("Favorite problems","Re-solve one problem per major pattern for fluency (20 min each).",["Choose 4 problems you enjoy|neetcode-150|M"]),
+ c("Light practice","Two easy-medium warm-ups. Stop at 45 minutes.",["Two warm-ups|neetcode-150|E"]),
+ c("Rest and review","No new problems. Skim Struggle Log.",[]),
+ c("Day 90: You're ready","One easy problem for fun. Then close the laptop and go outside.",["Any easy problem|neetcode-150|E"]),
+],
+[
+ d("Design cheat sheet","One page: framework, numbers, patterns, AI-specific building blocks.",[HI_INTRO,JEFF]),
+ d("Re-do your weakest design","Fix the exact gaps you identified in mocks.",[]),
+ d("Practice drawing and narrating","Sketch two diagrams quickly with a clear narrative.",[]),
+ d("Q&A with a senior engineer","Ask them to grill you on tradeoffs and failure modes.",MOCKS),
+ d("Light skim","Read your Design Journal highlights only.",[]),
+ d("Visualize and rest","Mentally rehearse the structure: requirements, APIs, data, diagram, deep dives, tradeoffs.",[]),
+],
+[
+ b("Final story review","Re-read your story bank; one pass only.",[]),
+ b("Final mock behavioral","Short and relaxed.",MOCKS),
+ b("Question list and logistics","Check schedule, interviewers, setup, internet, water.",[]),
+ b("Mindset","Write down 5 reasons you're ready (use your evidence).",[]),
+ b("Negotiation refresher","Re-read your notes; plan for offers.",[NEGOT]),
+ b("Celebrate","You did 90 days. Interview with curiosity, not fear.",[]),
+]);
+
+const PHASES=[
+ {n:"Foundations",w:"Weeks 1-2",c:"#2f5d50",t:"Build the toolkit: Big-O, Python, hashing, two pointers, stacks, sliding window, binary search. Learn the system design framework and start your story bank."},
+ {n:"Core patterns",w:"Weeks 3-6",c:"#3b6ea5",t:"Linked lists, trees, tries, heaps, backtracking, graphs, intro DP. Classic distributed systems plus the LLM serving, RAG and agent stack."},
+ {n:"Advanced + AI-flavored",w:"Weeks 7-9",c:"#b45309",t:"DP, greedy, intervals, design problems, plus coding rounds in the AI style: attention, tokenizer, sampling, rate limiter. ML system design."},
+ {n:"Integration + mocks",w:"Weeks 10-12",c:"#7c3a6b",t:"Mixed random practice, timed mocks, full-loop simulations, and feedback loops."},
+ {n:"Taper",w:"Week 13",c:"#5b6770",t:"Stop learning. Consolidate, rest, and walk in confident."}
+];
+
+/* ===== OFFLINE NOTES: written for this plan, no internet needed ===== */
+/* CODE cheat sheets: t=title, w=when to use, c=complexity, tpl=Python template, tips=pitfalls */
+const CODE={
+big:{t:"Big-O and the Python toolkit",w:"Every problem. Before coding, say the brute-force cost, then how to beat it.",c:"O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n). Interviews assume n up to ~10^5, so O(n^2) usually fails.",
+tpl:`from collections import Counter, defaultdict, deque
+import heapq, bisect
+
+seen = set()                  # O(1) add / lookup
+count = Counter("hello")      # {'l': 2, 'h': 1, ...}
+graph = defaultdict(list)     # no KeyError on missing keys
+q = deque([1, 2])             # O(1) popleft (list.pop(0) is O(n))
+h = []; heapq.heappush(h, 3)  # min-heap; push -x for a max-heap
+i = bisect.bisect_left(sorted_list, x)   # binary search`,
+tips:["dict/set lookup is O(1) on average. This one fact solves a huge share of problems.","Never use list.pop(0) or 'x in list' inside a loop. Use deque and set.","String += in a loop is O(n^2). Collect pieces in a list and ''.join them.","Say your complexity out loud at the end: time AND space."]},
+hash:{t:"Hash map / hash set",w:"You need 'have I seen this?', counts, grouping, or pairing values in O(1).",c:"O(n) time, O(n) space.",
+tpl:`def two_sum(nums, target):
+    seen = {}                       # value -> index
+    for i, x in enumerate(nums):
+        if target - x in seen:
+            return [seen[target - x], i]
+        seen[x] = i
+
+# grouping: key = canonical form
+groups = defaultdict(list)
+for w in words:
+    groups[tuple(sorted(w))].append(w)`,
+tips:["Trade memory for speed: store what you've seen so you never rescan.","Pick a canonical key (sorted string, tuple of counts) to group equivalents.","Lists aren't hashable. Use tuples as keys."]},
+prefix:{t:"Prefix sums and sets",w:"Subarray sums, range queries, 'longest consecutive', anything that asks 'what came before me?'",c:"O(n) time, O(n) space.",
+tpl:`def subarray_sum_k(nums, k):
+    seen = {0: 1}          # prefix_sum -> how many times
+    total = res = 0
+    for x in nums:
+        total += x
+        res += seen.get(total - k, 0)   # earlier prefix that makes sum k
+        seen[total] = seen.get(total, 0) + 1
+    return res`,
+tips:["sum(i..j) = prefix[j] - prefix[i-1]. Seed the map with {0:1}.","For 'longest consecutive sequence', only start counting from numbers with no x-1 in the set."]},
+twoptr:{t:"Two pointers",w:"Sorted array, pairs/triples summing to a target, palindromes, in-place partitioning.",c:"O(n) after sorting (sort is O(n log n)).",
+tpl:`def two_sum_sorted(a, target):
+    l, r = 0, len(a) - 1
+    while l < r:
+        s = a[l] + a[r]
+        if s == target: return [l, r]
+        if s < target: l += 1     # need bigger sum
+        else:          r -= 1     # need smaller sum
+
+# 3Sum: sort, fix i, two-pointer the rest, skip duplicates
+# if i > 0 and a[i] == a[i-1]: continue`,
+tips:["Decide the move rule by asking: which pointer can only help if moved?","Skip duplicates after finding an answer to avoid repeated triples.","Container With Most Water: always move the shorter wall."]},
+stack:{t:"Stack",w:"Matching brackets, undo, evaluate expressions, 'most recent unresolved item'.",c:"O(n).",
+tpl:`def valid(s):
+    pair = {')':'(', ']':'[', '}':'{'}
+    st = []
+    for ch in s:
+        if ch in pair:
+            if not st or st.pop() != pair[ch]: return False
+        else:
+            st.append(ch)
+    return not st`,
+tips:["Python list is a stack: append / pop.","Min Stack: store (value, min_so_far) pairs.","Check empty stack before pop."]},
+mono:{t:"Monotonic stack",w:"'Next greater / smaller element', daily temperatures, histogram areas.",c:"O(n): every index pushed and popped once.",
+tpl:`def next_greater(a):
+    res = [-1] * len(a)
+    st = []                       # indices, values decreasing
+    for i, x in enumerate(a):
+        while st and a[st[-1]] < x:
+            res[st.pop()] = x     # x is the answer for those indices
+        st.append(i)
+    return res`,
+tips:["Store indices, not values, so you can compute distances.","Draw the stack after each step on paper; it makes the logic obvious.","Histogram: pop while current bar is shorter; width = i - left_index."]},
+window:{t:"Sliding window",w:"Longest/shortest subarray or substring with a condition; fixed-size windows.",c:"O(n): each pointer moves forward at most n times.",
+tpl:`def longest_no_repeat(s):
+    last, l, best = {}, 0, 0
+    for r, ch in enumerate(s):
+        if ch in last and last[ch] >= l:
+            l = last[ch] + 1          # shrink past the duplicate
+        last[ch] = r
+        best = max(best, r - l + 1)
+    return best
+
+# generic: for r in range(n): add a[r]; while invalid: remove a[l]; l += 1; update answer`,
+tips:["Expand right always; shrink left only while the window is invalid.","Use a Counter plus a 'formed' counter for 'minimum window' problems.","Max in window: deque of indices, decreasing values."]},
+bsearch:{t:"Binary search",w:"Sorted data, or any yes/no condition that flips once (monotonic).",c:"O(log n).",
+tpl:`def bs(a, target):
+    lo, hi = 0, len(a) - 1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if a[mid] == target: return mid
+        if a[mid] < target: lo = mid + 1
+        else:               hi = mid - 1
+    return -1          # lo is the insertion point`,
+tips:["Pick one template and stick to it. Off-by-one is the #1 bug.","Treat a 2D matrix as one flat sorted array: row = mid // cols, col = mid % cols.","bisect_left / bisect_right in the stdlib do this for you."]},
+bsans:{t:"Binary search on the answer / rotated arrays",w:"'Minimum speed / capacity such that feasible', rotated sorted arrays, peaks.",c:"O(n log range).",
+tpl:`def min_eating_speed(piles, h):
+    lo, hi = 1, max(piles)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        hours = sum((p + mid - 1) // mid for p in piles)   # ceil division
+        if hours <= h: hi = mid        # feasible, try smaller
+        else:          lo = mid + 1
+    return lo
+
+# rotated array: compare a[mid] with a[hi] to know which half is sorted`,
+tips:["Define feasible(x) first, then binary search the smallest feasible x.","Ceil division: (a + b - 1) // b.","For rotated arrays ask 'which half is sorted?' then decide where the target lies."]},
+ll:{t:"Linked lists: reverse, merge, dummy node",w:"Pointer manipulation, merging, in-place reordering.",c:"O(n) time, O(1) space.",
+tpl:`def reverse(head):
+    prev, cur = None, head
+    while cur:
+        nxt = cur.next
+        cur.next = prev
+        prev, cur = cur, nxt
+    return prev
+
+def merge(a, b):
+    dummy = tail = ListNode()
+    while a and b:
+        if a.val <= b.val: tail.next, a = a, a.next
+        else:              tail.next, b = b, b.next
+        tail = tail.next
+    tail.next = a or b
+    return dummy.next`,
+tips:["Draw boxes and arrows. Save next before you overwrite it.","A dummy head removes special cases for head deletion.","Always handle empty and single-node lists."]},
+llfast:{t:"Fast/slow pointers and dummy nodes",w:"Find the middle, detect cycles, Nth from end, reorder.",c:"O(n) time, O(1) space.",
+tpl:`def has_cycle(head):
+    slow = fast = head
+    while fast and fast.next:
+        slow, fast = slow.next, fast.next.next
+        if slow is fast: return True
+    return False
+
+# Nth from end: advance fast n steps, then move both until fast is None
+# Middle: when fast reaches the end, slow is at the middle`,
+tips:["Check 'fast and fast.next' to avoid None errors.","Reorder List = find middle, reverse second half, interleave.","Floyd's cycle also finds duplicates in arrays (treat values as next pointers)."]},
+lru:{t:"Design with hash map + linked list (LRU)",w:"'Design a cache / structure with O(1) operations.'",c:"O(1) get/put.",
+tpl:`from collections import OrderedDict
+class LRU:
+    def __init__(self, cap): self.cap, self.d = cap, OrderedDict()
+    def get(self, k):
+        if k not in self.d: return -1
+        self.d.move_to_end(k); return self.d[k]
+    def put(self, k, v):
+        self.d[k] = v; self.d.move_to_end(k)
+        if len(self.d) > self.cap: self.d.popitem(last=False)`,
+tips:["Interviewers often ask you to build it WITHOUT OrderedDict: hash map to nodes + doubly linked list with sentinel head/tail.","Most recent at one end, evict from the other.","LFU adds a frequency map of lists."]},
+tree:{t:"Binary trees: DFS recursion",w:"Anything on a tree: depth, balance, paths, equality, ancestors.",c:"O(n) time, O(h) stack space.",
+tpl:`def height(node):
+    if not node: return 0                 # base case first
+    return 1 + max(height(node.left), height(node.right))
+
+def diameter(root):
+    best = 0
+    def dfs(n):
+        nonlocal best
+        if not n: return 0
+        l, r = dfs(n.left), dfs(n.right)
+        best = max(best, l + r)           # update answer at each node
+        return 1 + max(l, r)              # return something useful upward
+    dfs(root); return best`,
+tips:["Trust the recursion: solve for a node assuming children are solved.","Two flows: pass info DOWN as parameters, return info UP as values.","Many 'path' problems keep a global best and return a one-sided value."]},
+bfs:{t:"BFS / level order on trees",w:"Level-by-level output, shortest steps in unweighted structures, right-side view.",c:"O(n) time, O(width) space.",
+tpl:`from collections import deque
+def level_order(root):
+    if not root: return []
+    out, q = [], deque([root])
+    while q:
+        level = []
+        for _ in range(len(q)):           # freeze this level's size
+            n = q.popleft()
+            level.append(n.val)
+            if n.left: q.append(n.left)
+            if n.right: q.append(n.right)
+        out.append(level)
+    return out`,
+tips:["The 'for _ in range(len(q))' trick separates levels.","Right-side view = last node of each level.","Use deque, not list, for the queue."]},
+bst:{t:"Binary search trees",w:"Ordered data; validate, kth smallest, LCA, construct from traversals.",c:"O(h) per lookup; O(n) full traversal.",
+tpl:`def is_valid(node, lo=float('-inf'), hi=float('inf')):
+    if not node: return True
+    if not (lo < node.val < hi): return False
+    return is_valid(node.left, lo, node.val) and is_valid(node.right, node.val, hi)
+
+# inorder traversal of a BST is SORTED -> kth smallest = kth item visited`,
+tips:["Validate with bounds, not just parent comparison.","Inorder = sorted. Preorder + inorder uniquely rebuilds a tree.","LCA in a BST: walk down; the split point is the answer."]},
+trie:{t:"Trie (prefix tree)",w:"Prefix lookups, autocomplete, word search on a board.",c:"O(L) per insert/search (L = word length).",
+tpl:`class Trie:
+    def __init__(self): self.kids, self.end = {}, False
+    def insert(self, w):
+        n = self
+        for ch in w:
+            n = n.kids.setdefault(ch, Trie())
+        n.end = True
+    def starts_with(self, p):
+        n = self
+        for ch in p:
+            if ch not in n.kids: return False
+            n = n.kids[ch]
+        return True`,
+tips:["Word Search II: build a trie of words, DFS the board, prune dead branches.","'.' wildcard search: branch over all children at that node."]},
+heap:{t:"Heap / priority queue (top K)",w:"Top K, kth largest, repeatedly take the smallest/largest, scheduling.",c:"O(n log k) for top K; push/pop O(log n).",
+tpl:`import heapq
+def top_k(nums, k):
+    h = []
+    for x in nums:
+        heapq.heappush(h, x)
+        if len(h) > k: heapq.heappop(h)   # keep the k largest
+    return h[0]                           # kth largest
+
+# max-heap: push -x. Tuples compare left to right: (priority, tiebreak, item)`,
+tips:["heapq is a min-heap only. Negate for max-heap.","To keep the K largest, use a MIN-heap of size K.","heapify(list) builds a heap in O(n)."]},
+twoheaps:{t:"Two heaps (running median) and scheduling",w:"Median of a stream, task scheduling with cooldowns.",c:"O(log n) per insert.",
+tpl:`class Median:
+    def __init__(self): self.lo, self.hi = [], []   # lo = max-heap (neg), hi = min-heap
+    def add(self, x):
+        heapq.heappush(self.lo, -x)
+        heapq.heappush(self.hi, -heapq.heappop(self.lo))
+        if len(self.hi) > len(self.lo):
+            heapq.heappush(self.lo, -heapq.heappop(self.hi))
+    def median(self):
+        if len(self.lo) > len(self.hi): return -self.lo[0]
+        return (-self.lo[0] + self.hi[0]) / 2`,
+tips:["Keep sizes equal or lo one bigger.","Task Scheduler: the most frequent task dictates idle slots."]},
+back:{t:"Backtracking",w:"Generate all subsets, permutations, combinations, boards (N-Queens, Sudoku).",c:"Exponential: O(2^n) subsets, O(n!) permutations.",
+tpl:`def subsets(nums):
+    res, path = [], []
+    def go(i):
+        if i == len(nums):
+            res.append(path[:]); return   # copy the path!
+        path.append(nums[i]); go(i + 1)   # choose
+        path.pop();           go(i + 1)   # skip (un-choose)
+    go(0); return res
+
+# duplicates: sort first, then skip if i > start and nums[i] == nums[i-1]`,
+tips:["Always draw the decision tree first.","Copy the path (path[:]) when saving a result.","Prune early: stop when the remaining sum is already negative."]},
+grid:{t:"Graphs on grids: DFS flood fill",w:"Count regions, area of island, grid connectivity.",c:"O(rows x cols).",
+tpl:`def islands(g):
+    R, C, n = len(g), len(g[0]), 0
+    def dfs(r, c):
+        if not (0 <= r < R and 0 <= c < C) or g[r][c] != '1': return
+        g[r][c] = '0'                      # mark visited
+        for dr, dc in ((1,0),(-1,0),(0,1),(0,-1)): dfs(r+dr, c+dc)
+    for r in range(R):
+        for c in range(C):
+            if g[r][c] == '1': n += 1; dfs(r, c)
+    return n`,
+tips:["Mark visited BEFORE recursing to avoid infinite loops.","Deep grids can hit Python's recursion limit. Use an explicit stack/BFS if needed.","Clone Graph: map old node -> new node during the DFS."]},
+multi:{t:"Multi-source BFS and boundary search",w:"Rotting oranges, walls and gates, 01 matrix, 'distance to nearest X'.",c:"O(rows x cols).",
+tpl:`def oranges(g):
+    R, C = len(g), len(g[0]); q = deque(); fresh = 0
+    for r in range(R):
+        for c in range(C):
+            if g[r][c] == 2: q.append((r, c))
+            elif g[r][c] == 1: fresh += 1
+    mins = 0
+    while q and fresh:
+        for _ in range(len(q)):
+            r, c = q.popleft()
+            for dr, dc in ((1,0),(-1,0),(0,1),(0,-1)):
+                nr, nc = r+dr, c+dc
+                if 0 <= nr < R and 0 <= nc < C and g[nr][nc] == 1:
+                    g[nr][nc] = 2; fresh -= 1; q.append((nr, nc))
+        mins += 1
+    return mins if not fresh else -1`,
+tips:["Push ALL sources into the queue first, then BFS once.","Surrounded Regions / Pacific Atlantic: start from the border inward."]},
+graph:{t:"Graph basics: adjacency list, BFS shortest path",w:"Any node/edge relationship: dependencies, networks, word ladders.",c:"O(V + E).",
+tpl:`def shortest(n, edges, s, t):
+    g = defaultdict(list)
+    for a, b in edges: g[a].append(b); g[b].append(a)
+    q, dist = deque([s]), {s: 0}
+    while q:
+        u = q.popleft()
+        if u == t: return dist[u]
+        for v in g[u]:
+            if v not in dist:
+                dist[v] = dist[u] + 1; q.append(v)
+    return -1`,
+tips:["Unweighted shortest path = BFS. Weighted = Dijkstra.","Always track visited. For directed graphs only add one direction.","Bipartite check: 2-color with BFS; conflict means not bipartite."]},
+topo:{t:"Topological sort (Kahn's algorithm)",w:"Course schedule, build order, any dependency DAG; also cycle detection.",c:"O(V + E).",
+tpl:`def order(n, prereqs):
+    g, indeg = defaultdict(list), [0] * n
+    for a, b in prereqs: g[b].append(a); indeg[a] += 1
+    q = deque(i for i in range(n) if indeg[i] == 0)
+    out = []
+    while q:
+        u = q.popleft(); out.append(u)
+        for v in g[u]:
+            indeg[v] -= 1
+            if indeg[v] == 0: q.append(v)
+    return out if len(out) == n else []     # shorter means a cycle`,
+tips:["If you can't process all nodes, there is a cycle.","Order may not be unique; any valid order is fine unless told otherwise."]},
+uf:{t:"Union-Find (disjoint set)",w:"Connected components, redundant edges, merging groups, Kruskal's MST.",c:"~O(1) per op with path compression.",
+tpl:`class UF:
+    def __init__(self, n): self.p = list(range(n)); self.sz = [1] * n
+    def find(self, x):
+        while self.p[x] != x:
+            self.p[x] = self.p[self.p[x]]   # path compression
+            x = self.p[x]
+        return x
+    def union(self, a, b):
+        a, b = self.find(a), self.find(b)
+        if a == b: return False             # already connected -> cycle
+        if self.sz[a] < self.sz[b]: a, b = b, a
+        self.p[b] = a; self.sz[a] += self.sz[b]; return True`,
+tips:["union returning False = this edge forms a cycle (Redundant Connection).","Components = number of successful unions subtracted from n."]},
+dijk:{t:"Dijkstra (weighted shortest path)",w:"Non-negative edge weights: network delay, cheapest path, minimum effort.",c:"O((V + E) log V).",
+tpl:`def dijkstra(g, src, n):
+    dist = [float('inf')] * n; dist[src] = 0
+    h = [(0, src)]
+    while h:
+        d, u = heapq.heappop(h)
+        if d > dist[u]: continue            # stale entry
+        for v, w in g[u]:
+            if d + w < dist[v]:
+                dist[v] = d + w
+                heapq.heappush(h, (dist[v], v))
+    return dist`,
+tips:["Doesn't work with negative weights (use Bellman-Ford).","Cheapest Flights with K stops: track (cost, stops) or run K+1 rounds of Bellman-Ford.","For 'minimize the max edge' variants, push the max-so-far instead of the sum."]},
+mst:{t:"Minimum spanning tree",w:"Connect all points/nodes at minimum total cost.",c:"Kruskal O(E log E) with Union-Find.",
+tpl:`def kruskal(n, edges):                 # edges: (w, a, b)
+    uf, total, used = UF(n), 0, 0
+    for w, a, b in sorted(edges):
+        if uf.union(a, b):
+            total += w; used += 1
+    return total if used == n - 1 else -1`,
+tips:["Sort edges by weight, add if it doesn't form a cycle.","Min Cost to Connect All Points: build all pairwise Manhattan edges, or use Prim with a heap."]},
+dp1:{t:"1-D Dynamic programming",w:"Counting ways, min/max cost over a sequence; the answer for n depends on smaller answers.",c:"Usually O(n) time, O(1)-O(n) space.",
+tpl:`# 1) define state  2) recurrence  3) base cases  4) order/memoize
+def rob(nums):                           # best loot ending at/before i
+    prev = cur = 0
+    for x in nums:
+        prev, cur = cur, max(cur, prev + x)
+    return cur
+
+from functools import lru_cache
+def coin_change(coins, amt):
+    @lru_cache(None)
+    def f(a):
+        if a == 0: return 0
+        if a < 0: return float('inf')
+        return 1 + min(f(a - c) for c in coins)
+    r = f(amt); return -1 if r == float('inf') else r`,
+tips:["Start with recursion + memo. Convert to a table only if needed.","Say the state in one sentence: 'dp[i] = best answer using the first i items'.","Rolling variables cut space to O(1) when dp[i] needs only the last 1-2 values."]},
+dp2:{t:"2-D DP (grids, two sequences)",w:"Two strings/sequences, grid paths, game/stock states.",c:"O(m x n) time and space (often reducible to one row).",
+tpl:`def lcs(a, b):
+    m, n = len(a), len(b)
+    dp = [[0] * (n + 1) for _ in range(m + 1)]
+    for i in range(1, m + 1):
+        for j in range(1, n + 1):
+            if a[i-1] == b[j-1]: dp[i][j] = dp[i-1][j-1] + 1
+            else:                dp[i][j] = max(dp[i-1][j], dp[i][j-1])
+    return dp[m][n]`,
+tips:["dp[i][j] = answer for the first i of A and the first j of B.","Add a padding row/column of zeros to avoid edge cases.","Stock with cooldown: model states (holding, sold, rest)."]},
+knap:{t:"Knapsack-style DP",w:"Subset sum, partition, target sum, coin change II (take it or skip it).",c:"O(n x capacity).",
+tpl:`def can_partition(nums):
+    s = sum(nums)
+    if s % 2: return False
+    target, dp = s // 2, {0}
+    for x in nums:
+        dp |= {t + x for t in dp if t + x <= target}
+    return target in dp
+
+# 1D array version: iterate capacity BACKWARDS for 0/1 knapsack, FORWARDS for unbounded (coin change II)`,
+tips:["0/1 knapsack = each item once (loop capacity downward). Unbounded = reuse allowed (loop upward).","Count combinations: items outer loop; count permutations: capacity outer loop."]},
+dpstr:{t:"String DP (edit distance, palindromes)",w:"Match/insert/delete/replace, palindromic substrings, interleaving.",c:"O(m x n).",
+tpl:`def edit_distance(a, b):
+    m, n = len(a), len(b)
+    dp = [[0]*(n+1) for _ in range(m+1)]
+    for i in range(m+1): dp[i][0] = i
+    for j in range(n+1): dp[0][j] = j
+    for i in range(1, m+1):
+        for j in range(1, n+1):
+            if a[i-1] == b[j-1]: dp[i][j] = dp[i-1][j-1]
+            else: dp[i][j] = 1 + min(dp[i-1][j], dp[i][j-1], dp[i-1][j-1])
+    return dp[m][n]
+
+# palindromes: expand around each center (odd and even)`,
+tips:["Palindromic substrings: expand around centers, O(n^2), simpler than DP.","State diagram: insert = (i, j-1), delete = (i-1, j), replace = (i-1, j-1)."]},
+greedy:{t:"Greedy",w:"Local best choice never hurts: jump games, scheduling, gas station, partitioning.",c:"Often O(n) or O(n log n) with sorting.",
+tpl:`def can_jump(nums):
+    far = 0
+    for i, x in enumerate(nums):
+        if i > far: return False
+        far = max(far, i + x)
+    return True
+
+# Gas station: if total gas < total cost -> -1; else restart start whenever tank < 0`,
+tips:["Try to find a counterexample before trusting greedy; otherwise use DP.","Sorting first is a common step (by end time, by ratio, by deadline).","Explain WHY the local choice is safe; interviewers want the argument."]},
+interval:{t:"Intervals",w:"Merge, insert, overlap counting, scheduling rooms.",c:"O(n log n) from sorting.",
+tpl:`def merge(iv):
+    iv.sort()
+    out = [iv[0]]
+    for s, e in iv[1:]:
+        if s <= out[-1][1]: out[-1][1] = max(out[-1][1], e)
+        else: out.append([s, e])
+    return out
+
+# max overlap: sweep line of (+1 at start, -1 at end) events; or a min-heap of end times`,
+tips:["Sort by start (merge) or by end (max non-overlapping).","Touching intervals: decide if [1,2] and [2,3] overlap (read the problem).","Heap of end times answers 'how many rooms'."]},
+matrix:{t:"Matrix manipulation",w:"Rotate, spiral, zero rows/columns, in-place tricks.",c:"O(rows x cols).",
+tpl:`def rotate(m):                 # 90 degrees clockwise, in place
+    m.reverse()                # flip vertically
+    for i in range(len(m)):
+        for j in range(i):
+            m[i][j], m[j][i] = m[j][i], m[i][j]   # transpose
+
+# spiral: shrink top/bottom/left/right boundaries after each pass`,
+tips:["Rotate = transpose + reverse (in the right order).","Set Matrix Zeroes: use first row/col as markers for O(1) space."]},
+bits:{t:"Bit manipulation and math tricks",w:"Single number, counting bits, power of two, missing number.",c:"O(1) or O(log n) per number.",
+tpl:`x ^ x == 0; x ^ 0 == x           # XOR cancels pairs: Single Number
+n & (n - 1)                      # clears lowest set bit; ==0 -> power of two (n > 0)
+n >> 1 ; n & 1                   # shift; test last bit
+bin(n).count('1')                # popcount
+# fast power: pow(x, n) by squaring in O(log n)`,
+tips:["XOR over all elements finds the unpaired one.","Counting Bits: bits[i] = bits[i >> 1] + (i & 1).","In Python ints are unbounded; mask with 0xFFFFFFFF for 32-bit problems."]},
+design:{t:"Data structure design problems",w:"'Design X with O(1) operations': HashMap, RandomizedSet, LFU, Browser History.",c:"Target O(1) per operation.",
+tpl:`import random
+class RandomizedSet:
+    def __init__(self): self.a, self.pos = [], {}
+    def insert(self, v):
+        if v in self.pos: return False
+        self.pos[v] = len(self.a); self.a.append(v); return True
+    def remove(self, v):
+        if v not in self.pos: return False
+        i, last = self.pos[v], self.a[-1]
+        self.a[i], self.pos[last] = last, i      # swap with last
+        self.a.pop(); del self.pos[v]; return True
+    def getRandom(self): return random.choice(self.a)`,
+tips:["Combine structures: dict for lookup + list/heap/linked list for order.","Swap-with-last makes array deletion O(1).","State invariants out loud."]},
+ai_attn:{t:"Implement attention (NumPy)",w:"AI coding rounds; proves you understand transformers beyond the API.",c:"O(n^2 d) time, O(n^2) memory for sequence length n.",
+tpl:`import numpy as np
+def softmax(x, axis=-1):
+    x = x - x.max(axis=axis, keepdims=True)      # numerical stability
+    e = np.exp(x); return e / e.sum(axis=axis, keepdims=True)
+
+def attention(Q, K, V, causal=False):
+    d = Q.shape[-1]
+    scores = Q @ K.swapaxes(-1, -2) / np.sqrt(d)
+    if causal:
+        mask = np.triu(np.ones(scores.shape[-2:]), 1).astype(bool)
+        scores = np.where(mask, -1e9, scores)
+    return softmax(scores) @ V
+
+# multi-head: split d_model into h heads, run attention per head, concat, project`,
+tips:["Know the shapes: Q,K,V = (batch, heads, seq, d_head).","Scale by sqrt(d_head) so softmax doesn't saturate.","KV cache: at decode time reuse previous K,V and only compute the new token's Q."]},
+ai_bpe:{t:"Implement a BPE tokenizer",w:"Tokenizer questions; shows you understand vocab, merges and cost.",c:"Training O(merges x n); encoding applies merges in learned order.",
+tpl:`from collections import Counter
+def pairs(ids): return Counter(zip(ids, ids[1:]))
+def merge(ids, pair, new):
+    out, i = [], 0
+    while i < len(ids):
+        if i < len(ids)-1 and (ids[i], ids[i+1]) == pair: out.append(new); i += 2
+        else: out.append(ids[i]); i += 1
+    return out
+
+def train(text, vocab_size):
+    ids, merges = list(text.encode("utf-8")), {}
+    for new in range(256, vocab_size):
+        c = pairs(ids)
+        if not c: break
+        p = max(c, key=c.get); merges[p] = new
+        ids = merge(ids, p, new)
+    return merges`,
+tips:["Start from raw bytes (256 base tokens) so nothing is out-of-vocabulary.","Encoding: repeatedly merge the pair with the lowest merge index.","More tokens per word = higher cost and latency; this is why vocab design matters."]},
+ai_sample:{t:"Sampling: temperature, top-k, top-p, beam",w:"Decoding questions; controlling diversity vs determinism.",c:"O(V log V) for sorting vocab per step (V = vocab size).",
+tpl:`def sample(logits, temp=1.0, top_k=0, top_p=1.0):
+    logits = np.array(logits) / max(temp, 1e-6)
+    probs = softmax(logits)
+    idx = np.argsort(-probs)
+    if top_k: idx = idx[:top_k]
+    p = probs[idx]
+    if top_p < 1.0:
+        keep = np.cumsum(p) - p < top_p          # smallest set with mass >= top_p
+        idx, p = idx[keep], p[keep]
+    p = p / p.sum()
+    return np.random.choice(idx, p=p)`,
+tips:["Temperature < 1 sharpens; > 1 flattens; 0 is greedy.","Top-p adapts to confidence; top-k is fixed size.","Beam search keeps the best B partial sequences; good for translation, worse for open-ended chat."]},
+ai_knn:{t:"Embedding search and k-means",w:"Retrieval/RAG coding rounds.",c:"Brute-force kNN O(N d) per query. ANN indexes trade recall for speed.",
+tpl:`def cosine_topk(q, M, k):
+    q = q / np.linalg.norm(q); M = M / np.linalg.norm(M, axis=1, keepdims=True)
+    sims = M @ q
+    idx = np.argpartition(-sims, k)[:k]
+    return idx[np.argsort(-sims[idx])]
+
+def kmeans(X, k, iters=20):
+    C = X[np.random.choice(len(X), k, replace=False)]
+    for _ in range(iters):
+        lab = ((X[:, None] - C[None]) ** 2).sum(-1).argmin(1)
+        C = np.array([X[lab == j].mean(0) if (lab == j).any() else C[j] for j in range(k)])
+    return lab, C`,
+tips:["Normalize vectors so dot product = cosine similarity.","argpartition avoids a full sort.","Mention HNSW / IVF as the production answer and the recall vs latency tradeoff."]},
+ai_async:{t:"Rate limiter, retry and async batching",w:"Production-flavored coding rounds for AI platforms.",c:"O(1) per request for a token bucket.",
+tpl:`import time, asyncio, random
+class TokenBucket:
+    def __init__(self, rate, cap): self.rate, self.cap, self.tok, self.t = rate, cap, cap, time.monotonic()
+    def allow(self, n=1):
+        now = time.monotonic()
+        self.tok = min(self.cap, self.tok + (now - self.t) * self.rate); self.t = now
+        if self.tok >= n: self.tok -= n; return True
+        return False
+
+async def retry(fn, tries=5, base=0.2):
+    for i in range(tries):
+        try: return await fn()
+        except Exception:
+            if i == tries - 1: raise
+            await asyncio.sleep(base * 2**i * random.uniform(0.5, 1.5))   # backoff + jitter`,
+tips:["Use time.monotonic(), not time.time().","Always add jitter to backoff to avoid thundering herds.","Idempotency: only retry operations that are safe to repeat."]},
+ai_stream:{t:"Streaming and text pipelines",w:"Chunking documents, merging streams, parsing token streams.",c:"O(n) streaming, O(1) memory per chunk.",
+tpl:`def chunk(text, size=500, overlap=50):
+    step = size - overlap
+    for i in range(0, max(len(text) - overlap, 1), step):
+        yield text[i:i + size]
+
+import heapq
+def merge_streams(*its):                 # k sorted iterators -> one sorted stream
+    return heapq.merge(*its)`,
+tips:["Overlap preserves context across chunk boundaries.","Prefer generators so you never hold the whole document in memory.","Chunk on semantic boundaries (headings, sentences) when you can."]},
+mock:{t:"How to run a timed mock",w:"Mock days. Practice the real interview process, not just the solution.",c:"45-60 minutes per round.",
+tpl:`0-5 min    Clarify: inputs, constraints, edge cases, examples
+5-10 min   Brute force + its complexity, then the optimization idea
+10-30 min  Code cleanly; narrate; name variables well
+30-40 min  Test by hand with a small example + one edge case
+40-45 min  State time/space; discuss follow-ups`,
+tips:["If stuck for 5 minutes, say what you've tried and ask a targeted question.","Never go silent. Thinking aloud is the signal being graded.","After the mock, write what went wrong in your Struggle Log."]},
+review:{t:"Review day: the Struggle Log method",w:"End of every week.",c:"Redo after 3 days, 1 week, 3 weeks.",
+tpl:`Struggle Log entry:
+  Problem:   Longest Substring Without Repeating Characters
+  Pattern:   sliding window + last-seen map
+  Mistake:   moved left pointer backwards
+  Fix:       l = max(l, last[ch] + 1)
+  Redo on:   +3d, +7d, +21d`,
+tips:["Use the flag button on any problem you struggled with. The Revision tab collects them.","Redo from a blank file with no notes. Recognition is not recall.","Fewer problems revisited deeply beat many problems seen once."]},
+mix:{t:"Mixed practice under pressure",w:"Weeks 10-12: random problems like a real interview.",c:"25 minutes per medium.",
+tpl:`Before typing, answer in one line each:
+  1. What is the input size?  -> target complexity
+  2. Which pattern does this smell like?
+  3. What is the simplest brute force?
+  4. What data structure removes the repeated work?`,
+tips:["Name the pattern within 2 minutes. If you can't, it's a pattern gap to log.","Time-box: at 25 minutes read the hint, not the full solution.","Mix topics; don't let yourself guess the pattern from the chapter."]},
+taper:{t:"Taper and confidence",w:"Final week.",c:"Light practice only.",
+tpl:`Last 7 days:
+  - No new topics
+  - 1-2 warm-up problems per day, stop at 45 minutes
+  - Re-read pattern cheat sheets and Struggle Log
+  - Sleep 7-8h; sleep beats cramming`,
+tips:["Confidence comes from having a process, not from knowing every problem.","Prepare logistics: editor, network, camera, water, schedule."]}
+};
+
+/* DESIGN notes: t=title, pts=key points, nums=numbers to remember, ask=what interviewers probe */
+const DES={
+framework:{t:"The system design framework",pts:["1. Requirements: functional (what) and non-functional (scale, latency, availability, consistency). Ask, don't assume.","2. Back-of-envelope: users, QPS, storage, bandwidth.","3. API: 3-5 key endpoints with inputs/outputs.","4. Data model: entities, keys, access patterns drive the DB choice.","5. High-level design: boxes and arrows for the main flow.","6. Deep dives: pick the 2 hardest parts (scaling hotspot, consistency, ranking).","7. Tradeoffs, failure modes, monitoring, evolution."],nums:"Spend ~5 min requirements, ~5 estimation/API, ~15 high level, ~15 deep dives, ~5 wrap-up.",ask:"Staff signal: you drive the conversation and call out tradeoffs before being asked."},
+net:{t:"Networking: HTTP, DNS, TCP, CDN",pts:["URL -> DNS lookup -> TCP (+TLS) handshake -> HTTP request -> server -> response.","DNS caches at browser, OS, resolver; TTL controls staleness.","HTTP/1.1 vs HTTP/2 (multiplexing) vs HTTP/3 (QUIC, over UDP).","CDN caches static content near users: lower latency, offloads origin.","WebSockets/SSE for server push; long polling as fallback."],nums:"Same-region round trip ~0.5 ms; cross-continent ~100-150 ms.",ask:"When would you use WebSockets vs polling? What does a CDN miss cost?"},
+lb:{t:"Load balancers and reverse proxies",pts:["L4 (TCP) is fast and simple; L7 (HTTP) can route by path/header and terminate TLS.","Algorithms: round robin, least connections, weighted, consistent hashing for sticky/cache locality.","Health checks remove bad backends; the LB itself needs redundancy.","Stateless services scale horizontally; keep sessions in a shared store."],nums:"One LB handles tens of thousands of conns; scale via DNS or anycast.",ask:"How do you avoid the load balancer being a single point of failure?"},
+cache:{t:"Caching",pts:["Cache-aside: app reads cache, on miss reads DB and populates. Most common.","Write-through (safe, slower writes), write-back (fast, risk of loss), write-around.","Eviction: LRU, LFU, TTL.","Stampede protection: request coalescing, locks, jittered TTLs.","Invalidation is the hard part: TTL, explicit delete on write, or event-driven."],nums:"Memory ~100 ns, SSD ~100 us, network in region ~0.5 ms. Redis ~100k+ ops/s per node.",ask:"What breaks if the cache and DB disagree? What if a hot key melts one shard?"},
+db:{t:"Databases: SQL vs NoSQL, indexes",pts:["SQL: relations, joins, ACID transactions. Default choice until scale or shape says otherwise.","Key-value (DynamoDB/Redis): simple access patterns, massive scale.","Document (MongoDB): flexible schema. Wide-column (Cassandra): write-heavy, time series.","Graph for relationship traversals. Search engines (Elasticsearch) for text.","Indexes (B-tree) speed reads but slow writes and cost space; design them from queries."],nums:"A single Postgres node comfortably handles ~10k simple QPS; scale reads with replicas first.",ask:"Why this database for this access pattern? What index would you add?"},
+estimate:{t:"Back-of-envelope estimation",pts:["Seconds/day ~ 86,400 (use 100k). 1M req/day ~ 12 QPS. 100M/day ~ 1,200 QPS.","Peak is typically 2-5x average.","Storage = items x size x retention x replication.","Bandwidth = QPS x payload size.","Round aggressively and state assumptions."],nums:"2^10 ~ 1K, 2^20 ~ 1M, 2^30 ~ 1B. 1 char ~ 1 byte, photo ~ 200KB-2MB, video min ~ 10-50MB.",ask:"Interviewers check you do the math to justify decisions (shard or not, cache or not)."},
+mock:{t:"How to run a 45-minute design mock",pts:["Set a timer; record yourself.","Clarify requirements for 3-5 minutes before drawing anything.","Draw the happy path first, then the failure paths.","Name each component's job and why it exists.","Finish with bottlenecks, failure modes, monitoring, and what you'd do with more time.","Afterwards write 5 lines in your Design Journal: covered, skipped, what the reference did better, a tradeoff to defend, a number to remember."],nums:"",ask:"Staff signal: calls out tradeoffs, cost, operability, and rollout without being prompted."},
+repl:{t:"Replication and sharding",pts:["Replication copies data for availability and read scale: leader/follower (async or sync), multi-leader, leaderless (quorum).","Async replication risks losing recent writes at failover; sync risks latency.","Sharding splits data across nodes by key (hash, range, directory). Hash spreads load; range supports scans but risks hot spots.","Resharding is painful: use consistent hashing or many small virtual shards.","Cross-shard transactions and joins are expensive. Design keys to keep related data together."],nums:"Choose shard key by access pattern and cardinality.",ask:"How do you handle a hot shard or a celebrity user?"},
+cap:{t:"CAP, PACELC and consistency models",pts:["During a network partition you choose consistency (reject/err) or availability (serve possibly stale).","PACELC: even without partitions, you trade latency vs consistency.","Strong (linearizable) > sequential > causal > eventual. Pick per feature.","Examples: bank balance needs strong; like counts and feeds can be eventual.","Read-your-writes and monotonic reads are practical middle grounds."],nums:"",ask:"What consistency level for each feature in your design and why?"},
+queue:{t:"Message queues and Kafka",pts:["Queues decouple producers from consumers, absorb spikes, enable retries.","Kafka is a partitioned, replicated log: ordering is per partition; consumer groups split partitions.","Delivery: at-most-once, at-least-once (default), exactly-once only with idempotent consumers/transactions.","Use a dead-letter queue for poison messages; monitor consumer lag.","Pick partition keys that preserve needed ordering (e.g., per user)."],nums:"Kafka can sustain 100k-1M msgs/s per cluster with partitioning.",ask:"What happens if a consumer crashes mid-message?"},
+api:{t:"API design and idempotency",pts:["REST: resources + verbs; gRPC: low latency typed RPC between services; GraphQL: flexible client queries.","Pagination: cursor-based beats offset at scale.","Idempotency keys make retries safe (payments, order creation).","Version APIs; make changes backward compatible.","Return clear errors; add rate-limit headers; timeouts everywhere."],nums:"",ask:"What happens if the client retries this request? How do you evolve the API?"},
+ratelimit:{t:"Rate limiting",pts:["Token bucket: allows bursts, refills at a steady rate. Most common.","Leaky bucket: smooth output. Fixed window: simple but allows 2x burst at edges. Sliding window log/counter: precise.","Store counters in Redis (atomic INCR + TTL or Lua script).","Limit per user, IP, API key, and endpoint; return 429 with Retry-After.","Distributed limits trade accuracy for latency: local buckets + periodic sync."],nums:"",ask:"Where does the limiter live (gateway vs service) and what if Redis is down (fail open or closed)?"},
+chash:{t:"Consistent hashing",pts:["Hash both nodes and keys onto a ring; a key belongs to the next node clockwise.","Adding or removing a node moves only ~1/N of keys (vs nearly all with hash mod N).","Virtual nodes smooth the distribution and handle heterogeneous machines.","Used by Dynamo, Cassandra, memcached clients, CDNs."],nums:"",ask:"What happens to the data when a node dies? How do replicas map on the ring?"},
+kv:{t:"Design a key-value store (Dynamo-style)",pts:["Partition by consistent hashing; replicate each key to N nodes.","Quorum: R + W > N gives read-your-writes. Tune W and R for latency vs consistency.","Conflicts resolved with vector clocks or last-write-wins; anti-entropy (Merkle trees) repairs replicas.","Gossip for membership; hinted handoff when a replica is temporarily down.","Storage engine: LSM tree (write-optimized) with compaction."],nums:"Typical N=3, R=2, W=2.",ask:"How do you handle node failure, conflicting writes, and hot keys?"},
+feed:{t:"Design a news feed",pts:["Fan-out on write: precompute each follower's feed (fast reads, expensive for celebrities).","Fan-out on read: build at request time (slow reads, cheap writes).","Hybrid: push for normal users, pull for celebrities.","Feed store: per-user list of post IDs in Redis; hydrate posts from a cache/DB.","Ranking: recency + engagement model; separate candidate generation from ranking."],nums:"",ask:"What about a user with 50M followers? How do you keep the feed fresh and ordered?"},
+chat:{t:"Design a chat system",pts:["Persistent connections (WebSocket) to chat servers; presence via heartbeats.","Message flow: sender -> chat server -> store -> route to recipient's server (via pub/sub) -> push.","Ordering: per-conversation sequence numbers.","Delivery: ack/receipts; offline users get push notifications and sync on reconnect.","Storage: wide-column or KV partitioned by conversation ID; group fan-out for large groups."],nums:"",ask:"How do you scale connections and guarantee ordering and no duplicates?"},
+notif:{t:"Design a notification system",pts:["Producers publish events; a notification service applies user prefs, templates and dedup.","Queue per channel (push, email, SMS) with provider-specific workers and retries.","Rate limit per user and provider; prioritize critical messages.","Track status for analytics and idempotency (dedup key).","Handle provider outages with fallbacks."],nums:"",ask:"How do you avoid spamming users or sending duplicates?"},
+typeahead:{t:"Design search typeahead",pts:["Trie or prefix index with precomputed top-K suggestions per node.","Rank by popularity, personalization, recency.","Build offline from logs (batch), update incrementally; cache hot prefixes at the edge.","Latency target < 100 ms: debounce on client, cache results, limit candidate set."],nums:"",ask:"How do you keep suggestions fresh without recomputing everything?"},
+storage:{t:"Design file upload / object storage",pts:["Split large files into chunks; upload in parallel with resumability (chunk IDs + checksums).","Metadata (name, owner, chunk list) in a DB; blobs in object storage (S3-like) replicated or erasure-coded.","Dedup by content hash; serve via CDN with signed URLs.","Sync: change events + versioning; conflict handling (last write wins or fork)."],nums:"Erasure coding ~1.5x storage vs 3x for replication.",ask:"How do you handle huge files, resume, and dedup?"},
+raft:{t:"Consensus (Raft)",pts:["One leader at a time, elected by majority vote with a term number.","Leader appends entries to its log and replicates; an entry is committed once a majority has it.","Followers redirect clients to the leader. Needs 2f+1 nodes to tolerate f failures.","Used by etcd, Consul; Paxos/ZAB are similar. Use it for metadata/locks, not bulk data."],nums:"3 or 5 nodes typical.",ask:"What happens during a network partition? Why majority quorums?"},
+txn:{t:"Transactions and isolation levels",pts:["ACID: atomicity, consistency, isolation, durability.","Read committed: no dirty reads. Snapshot/repeatable read: stable view. Serializable: as if one at a time.","Anomalies: dirty read, non-repeatable read, phantom, write skew.","Distributed transactions: 2PC (blocking) or sagas (compensating actions).","Optimistic concurrency (version checks) vs pessimistic locks."],nums:"",ask:"How do you transfer money across two services without 2PC?"},
+idem:{t:"Idempotency, retries, exactly-once",pts:["Networks fail ambiguously: you can't know if a request was processed, so clients retry.","'Exactly-once' = at-least-once delivery + idempotent processing.","Idempotency key stored with the result; duplicate requests return the stored result.","Retry with exponential backoff + jitter; cap attempts; use circuit breakers.","Outbox pattern keeps DB writes and event publishes consistent."],nums:"",ask:"Show me how a duplicate payment is prevented end to end."},
+es:{t:"Event sourcing and CQRS",pts:["Event sourcing: store immutable events; state = replay of events. Great audit/history, time travel.","CQRS: separate write model from read models optimized per query.","Costs: eventual consistency, schema evolution of events, replay time (use snapshots), complexity.","Good for audit-heavy domains and collaborative history; overkill for simple CRUD."],nums:"",ask:"When would you NOT use event sourcing?"},
+stream:{t:"Batch vs stream processing",pts:["Batch (Spark): high throughput, higher latency; good for backfills and training data.","Stream (Flink/Kafka Streams): low latency, windows, state.","Windows: tumbling, sliding, session. Handle late events with watermarks.","Lambda (both) vs Kappa (stream only, replay from log).","Exactly-once via checkpointing + idempotent sinks."],nums:"",ask:"How do you count clicks per minute when events arrive late?"},
+obs:{t:"Observability and SLOs",pts:["Metrics (what), logs (why), traces (where). Alert on symptoms (user impact), not causes.","SLI = measurement (latency, availability); SLO = target; error budget = allowed failures.","Golden signals: latency, traffic, errors, saturation.","Use burn-rate alerts; runbooks; blameless postmortems.","For AI: track quality metrics, token cost, tool-call errors, refusal rates."],nums:"99.9% = ~43 min downtime/month; 99.99% = ~4 min.",ask:"What SLOs would you set and how would you alert?"},
+llmserve:{t:"LLM inference: prefill, decode, KV cache",pts:["Prefill processes the whole prompt in parallel (compute-bound); decode generates one token at a time (memory-bandwidth-bound).","KV cache stores past keys/values so each new token doesn't recompute attention; it grows with sequence length and batch size.","Time to first token (TTFT) depends on prompt length; inter-token latency depends on decode speed.","Long contexts cost memory: KV size ~ 2 x layers x heads x head_dim x tokens x bytes."],nums:"A 70B model in FP16 needs ~140GB for weights alone.",ask:"Why are long prompts slow to start and long outputs slow to finish?"},
+vllm:{t:"LLM serving: batching and PagedAttention",pts:["Static batching wastes GPU when requests finish at different times.","Continuous batching adds/removes requests every step to keep the GPU busy.","PagedAttention stores KV cache in fixed-size blocks to avoid fragmentation, enabling larger batches.","Other tricks: prefix caching, speculative decoding, chunked prefill, tensor/pipeline parallelism."],nums:"",ask:"How do you trade latency vs throughput vs cost?"},
+gpu:{t:"GPUs, quantization and cost",pts:["Memory math: params x bytes per param (FP16 = 2, INT8 = 1, INT4 = 0.5).","Quantization shrinks memory and speeds decode with small quality loss.","Throughput = tokens/sec per GPU; cost per 1M tokens = GPU $/hr / (tokens/hr).","Tensor parallelism splits layers across GPUs for models that don't fit on one.","Smaller specialized models + routing often beat one large model on cost."],nums:"Rule of thumb: 70B INT4 ~35GB; one 80GB GPU can serve it with limited batch.",ask:"Estimate the GPUs for 70B at 100 QPS and say what you'd optimize first."},
+vec:{t:"Embeddings and vector databases",pts:["An embedding maps text/images to vectors; similar meaning = close vectors (cosine/dot product).","Exact kNN is O(N d). ANN indexes: HNSW (graph, high recall, memory heavy), IVF (clusters), PQ (compression).","Recall vs latency vs memory is the main knob.","Filters/metadata make ANN harder (pre- vs post-filtering).","Keep embedding model versions: changing the model requires re-embedding everything."],nums:"1M vectors x 768 dims x 4 bytes ~ 3GB.",ask:"When would you use exact search instead of ANN?"},
+rag:{t:"RAG architecture",pts:["Ingest: parse -> chunk -> embed -> index (+ metadata and ACLs).","Query: rewrite -> retrieve (hybrid) -> rerank -> assemble context -> generate with citations.","Failure modes: bad chunking, missed retrieval, lost-in-the-middle, stale data, permission leaks, hallucination.","Evaluate retrieval (recall@k) and generation (faithfulness, answer quality) separately.","Freshness: incremental indexing, deletes, versioning."],nums:"",ask:"Where does your RAG system fail first, and how do you measure it?"},
+chunk:{t:"Chunking, hybrid search and reranking",pts:["Chunk by structure (headings, paragraphs, code functions) with small overlap; typical 200-800 tokens.","Hybrid search = BM25 (keywords) + vectors; merge with reciprocal rank fusion.","Cross-encoder rerankers improve precision on the top 20-50 candidates.","Metadata filters (tenant, date, permissions) applied at query time.","Contextual chunk headers (doc title, section) improve retrieval."],nums:"",ask:"How would chunking differ for PDFs vs source code vs chat logs?"},
+eval:{t:"LLM evaluation",pts:["Start from real failure examples; build a labeled eval set that grows over time.","Metrics: task success, faithfulness, groundedness, safety, latency, cost.","LLM-as-judge: use clear rubrics, calibrate against human labels, watch for bias (position, verbosity).","Offline evals gate releases; online A/B and user feedback catch real-world drift.","Evaluate components (retrieval, tool calls) separately from end-to-end."],nums:"",ask:"How do you know a prompt or model change is actually better?"},
+agents:{t:"Agents and tool use",pts:["Workflows (predefined steps) are cheaper and more reliable than open-ended agents; use agents when the path can't be predetermined.","Loop: plan -> call tool -> observe -> continue until done or budget hit.","Tools need clear schemas, validation, timeouts, idempotency, least privilege.","Memory: short-term (context), long-term (retrieval/store); summarize to control context size.","Guardrails: step/budget limits, human approval for risky actions, tracing every step."],nums:"",ask:"How do you debug and bound an agent that loops or takes a harmful action?"},
+guard:{t:"Guardrails, safety and prompt injection",pts:["Treat all retrieved or user-supplied text as untrusted, including web pages and documents.","Prompt injection can make the model call tools or leak data: limit tool permissions, separate instructions from data, require confirmation for sensitive actions.","Input/output filters for PII, toxicity and policy; log and review.","Isolation: sandbox code execution; scope credentials per tenant.","Red-team regularly; track attack patterns."],nums:"",ask:"What can the worst-case injected document make your agent do?"},
+ftrag:{t:"Prompting vs RAG vs fine-tuning",pts:["Prompting: fastest, cheapest; try first.","RAG: when knowledge is large, changing or private; gives citations and updates without retraining.","Fine-tuning (e.g., LoRA): for style, format, or specialized behavior, or to shrink latency/cost with a smaller model.","They compose: fine-tuned model + RAG + good prompts.","Always have an eval set before deciding."],nums:"",ask:"Give a case where fine-tuning is the wrong answer."},
+mlplat:{t:"ML platform: features, training, serving",pts:["Feature store: consistent features for training and serving (avoid training-serving skew).","Training pipeline: data validation, versioned datasets, experiment tracking, model registry.","Serving: online (low latency), batch, streaming; canary and shadow deployments.","CI/CD for models with automated eval gates and rollback.","Lineage and reproducibility: code + data + config versions."],nums:"",ask:"How do you roll back a bad model safely?"},
+monitor:{t:"Monitoring, drift and experimentation",pts:["Monitor inputs (data drift), outputs (quality, safety), and system health (latency, errors, cost).","Drift types: data drift, concept drift, label delay.","A/B testing: randomization unit, sample size, guardrail metrics, novelty effects, sequential peeking.","Shadow and canary releases reduce risk.","LLM apps: sample production traces for human/LLM review."],nums:"",ask:"What would trigger an automatic rollback of a model or prompt change?"},
+recsys:{t:"Recommendation systems",pts:["Two stages: candidate generation (recall, thousands from millions) then ranking (precision, hundreds) then re-ranking (diversity, business rules).","Signals: clicks, watch time, likes; beware of feedback loops and popularity bias.","Cold start: content features, popularity, exploration (bandits).","Offline metrics (NDCG, recall@k) vs online metrics (CTR, retention).","Serving: precomputed embeddings + ANN for retrieval; feature store for ranking."],nums:"",ask:"How do you handle new users and avoid filter bubbles?"},
+searchrank:{t:"Search ranking",pts:["Pipeline: query understanding -> retrieval (inverted index + vectors) -> learning-to-rank -> personalization.","Metrics: NDCG, MRR, click-through, abandonment.","Training data from clicks needs position-bias correction.","Latency budget ~200 ms: index sharding, caching, early termination."],nums:"",ask:"How do you evaluate a new ranker before shipping?"},
+ads:{t:"Ads / click prediction",pts:["Predict pCTR/pCVR with calibrated probabilities; ranking by expected value (bid x pCTR).","Features must be fresh and consistent between training and serving.","Auctions (second price), budgets pacing, delayed conversion labels.","Huge sparse features: embeddings, hashing."],nums:"",ask:"What is training-serving skew and how do you detect it?"},
+fraud:{t:"Fraud and anomaly detection",pts:["Layered: rules for known bad, ML for subtle patterns, human review for edge cases.","Latency budget (tens of ms) for synchronous decisions; async for deeper analysis.","Labels are delayed and imbalanced: use precision/recall at a threshold tied to cost.","Adversaries adapt: retrain often, monitor drift, keep a feedback loop from investigators.","Graph features (shared devices, cards) are powerful."],nums:"",ask:"What's the cost tradeoff between false positives and missed fraud?"},
+moder:{t:"Content moderation",pts:["Multi-stage classifiers: cheap fast filters first, heavier models and humans for borderline cases.","Policy versioning; appeals; audit trail.","Thresholds per category and per region; precision/recall tradeoffs by severity.","Queue prioritization by predicted harm and reach."],nums:"",ask:"How do you roll out a new policy without regressions?"},
+semcache:{t:"Semantic caching and LLM cost control",pts:["Prompt caching for repeated prefixes reduces cost and latency.","Semantic cache: embed the query, return a cached answer if similarity is high; risk of wrong hits, so use thresholds and TTLs.","Route easy queries to small/cheap models, hard ones to larger models.","Limit tokens: trim context, summarize history, set max output.","Track cost per request and per feature; set budgets and alerts."],nums:"",ask:"What quality guardrails prevent a cost optimization from hurting answers?"},
+tradeoff:{t:"Trade-off thinking",pts:["Name the options, the decision criteria, and your recommendation with reasons.","Typical axes: latency, cost, consistency, complexity, time to build, operability, risk.","Prefer reversible decisions; call out one-way doors.","State what you'd monitor to know if the decision was wrong.","Avoid 'it depends' without saying what it depends on."],nums:"",ask:"Staff signal: you decide, justify, and describe the exit plan."},
+docs:{t:"Design docs, RFCs, ADRs",pts:["Structure: context/problem, goals and non-goals, proposal, alternatives considered, risks, rollout plan, open questions.","ADRs capture one decision: context, decision, consequences.","Good docs are short, decision-focused and reviewed early.","Staff engineers lead alignment through writing and review."],nums:"",ask:"Walk me through a design doc you wrote and how it changed after feedback."},
+ha:{t:"Availability, multi-region and disaster recovery",pts:["RTO (time to recover) and RPO (data you can lose) set the design.","Active-passive is simpler; active-active gives lower latency but needs conflict handling.","Redundancy across AZs first, regions when required.","Failover drills, health checks, DNS/traffic management.","Graceful degradation: serve stale data or reduced features instead of failing."],nums:"",ask:"What do you do when a whole region goes down?"},
+sec:{t:"Security, privacy and multi-tenancy",pts:["AuthN (who) vs AuthZ (what); least privilege; short-lived credentials.","Tenant isolation: separate keys, namespaces, rate limits, and noisy-neighbor protection.","Encrypt in transit and at rest; manage keys; PII minimization and retention.","Audit logs; data residency; compliance requirements.","For AI: permissions-aware retrieval and prompt injection defenses."],nums:"",ask:"How do you prevent one tenant's data leaking into another's results?"},
+cost:{t:"Cost and capacity planning",pts:["Cost per request = compute + storage + network + vendor fees. Know the top 2 cost drivers.","Autoscaling on the right signal; reserved vs spot capacity.","Caching, batching, compression and tiered storage cut cost.","For LLMs: tokens dominate; route, cache and trim.","Tie cost to business value (cost per active user)."],nums:"",ask:"What would you cut if cost had to drop by 30%?"},
+migrate:{t:"Build vs buy and migrations",pts:["Buy for commodity, build where it differentiates; account for operations and lock-in.","Migration pattern: dual write or CDC, backfill, shadow reads, compare, cut over gradually, keep rollback.","Strangler fig: route traffic to the new system piece by piece.","Define success metrics and a rollback trigger before starting."],nums:"",ask:"How do you migrate a live database with zero downtime?"},
+agentic:{t:"Design an agentic coding assistant",pts:["Components: IDE/CLI client, orchestrator, context builder (repo index, search), tool layer (read/edit files, run tests, terminal), sandbox, model gateway.","Context management is the core problem: retrieve relevant files, summarize, keep within budget.","Safety: sandboxed execution, permission prompts, diffs for review, secrets handling.","Evaluate on task success (tests pass), regressions, cost per task, latency.","Handle long-running tasks with checkpoints and resumability."],nums:"",ask:"How do you stop it from making destructive changes?"},
+voice:{t:"Design real-time voice AI",pts:["Pipeline: streaming ASR -> LLM -> streaming TTS, overlapped to hide latency.","Latency budget to first audio ~ 500-800 ms: stream everything, small models, prompt caching.","Handle barge-in (user interrupts) and endpointing (when speech ends).","Transport: WebRTC/WebSocket; jitter buffers.","Fallbacks for ASR errors; evaluate WER, latency, task success."],nums:"",ask:"Where does the latency go and what do you optimize first?"},
+docproc:{t:"Design a document-processing pipeline",pts:["Ingest -> classify -> OCR/layout parsing -> extraction (LLM + schema) -> validation -> human review for low confidence -> store.","Confidence scores route work; queues and retries for each stage.","Schema versioning; idempotent steps; audit trail.","Evaluate field-level accuracy; sample for QA."],nums:"",ask:"How do you control cost on thousands of long documents?"},
+datapl:{t:"Design a training data platform",pts:["Collection, labeling (human + model-assisted), quality checks, versioning and lineage.","Dedup and filtering; privacy and consent handling.","Dataset versions immutable and reproducible; tie to model versions.","Feedback loops from production errors into new labels."],nums:"",ask:"How do you detect label noise and data leakage between train and eval?"},
+evalplat:{t:"Design an LLM evaluation platform",pts:["Datasets (versioned), runners (parallel, rate-limited), scorers (programmatic, LLM judge, human), result store, comparisons and dashboards.","CI integration: block regressions on key suites.","Trace-level logging to debug failures; slice by scenario.","Cost control: sample, cache model calls."],nums:"",ask:"How do you keep judge models from drifting or being biased?"},
+versioning:{t:"Design prompt/config versioning platform",pts:["Immutable versions with content hash; mutable pointers (environments/aliases) to a version.","Changes reviewed and tested against evals before promotion; staged rollout and instant rollback.","Diffing, audit log, ownership, and dependency tracking (prompt -> model -> tools).","Separate revision (draft edit), change (proposed set), and version (published snapshot) if multiple authors collaborate.","Runtime fetch with caching and pinning for reproducibility."],nums:"",ask:"How do you roll back safely and know what a given request used?"},
+review:{t:"Review and consolidate",pts:["Re-read your Design Journal and cheat sheets.","Redo your weakest design from memory, then compare with the notes.","Practice drawing and narrating a clean diagram quickly.","Update the list of numbers and tradeoffs you tend to forget."],nums:"",ask:""}
+};
+
+/* BEHAVIORAL guides */
+const BEH={
+staffrole:{t:"What Staff engineers do",pts:["Scope: work spans teams or the org; you pick or shape the problems.","Ambiguity: you define the problem, not just solve it.","Influence: you lead through design, writing, review, mentoring and relationships rather than authority.","Judgment: technical strategy, tradeoffs, and knowing what NOT to build.","Multiplier effect: the team is better because you were there."],ask:"Be ready to describe a time your impact went beyond your own code."},
+archetype:{t:"Staff archetypes",pts:["Tech Lead: guides one team's technical direction.","Architect: owns direction and quality across an area.","Solver: parachutes into hard problems.","Right Hand: extends a senior leader's reach.","Know which you are, and which your target role expects."],ask:"Which archetype fits you and what evidence supports that?"},
+star:{t:"STAR for Staff stories",pts:["Situation (1-2 sentences), Task (what was at stake), Action (what YOU did, why, who you influenced), Result (numbers + what changed after).","Spend ~60% on Action: decisions, tradeoffs, alignment.","Use 'I' for your decisions and 'we' for team outcomes.","End with impact and a lesson learned.","Keep to 2-3 minutes; offer detail on request."],ask:"Practice a 15-second headline for each story."},
+rubric:{t:"Know the company rubric",pts:["Read the company's values or leadership principles and map your stories to them.","Find what Staff means there: scope, autonomy, expected influence.","Check level mapping (Senior vs Staff) and typical interview loop.","Prepare 3 stories per core value."],ask:""},
+inventory:{t:"Story inventory",pts:["List every project in the last 5 years: scope, your role, outcome.","Mark stories with cross-team scope, ambiguity, conflict or measurable impact.","Pick 8-10 flexible stories that cover: leadership, ambiguity, conflict, failure, mentoring, influence, strategy, execution under pressure.","Note the number that proves each result."],ask:""},
+s_lead:{t:"Technical leadership across teams",pts:["Typical question: 'Tell me about a project you led that spanned multiple teams.'","Show: how you identified stakeholders, aligned on a goal, resolved conflicts, tracked progress.","Staff listeners want to hear scope and how you operated without authority.","Avoid: describing only your own coding."],ask:""},
+s_amb:{t:"Navigating ambiguity",pts:["Typical question: 'Tell me about a time the problem was unclear.'","Show how you framed the problem, defined success, ran small experiments, and committed to a direction.","Mention what you chose NOT to do."],ask:""},
+s_conf:{t:"Disagreement and conflict",pts:["Typical question: 'Tell me about a time you disagreed with a peer or leader.'","Show curiosity about their view, data-driven discussion, and a path to a decision (disagree and commit if needed).","Avoid blaming; show the relationship afterward."],ask:""},
+s_fail:{t:"Failure or mistake",pts:["Pick a real mistake with real consequences, not a disguised success.","Own it quickly, explain what you learned, and show the systemic change you made.","Spend half the answer on what changed afterwards."],ask:""},
+s_mentor:{t:"Mentoring and raising the bar",pts:["Show specific people you grew and how (feedback, stretch work, sponsorship).","Show team-level improvements: reviews, standards, onboarding, docs.","Quantify: promotions, reduced incidents, faster onboarding."],ask:""},
+s_infl:{t:"Influence without authority",pts:["Show how you built trust, used data and prototypes, found shared incentives, and made it easy for others to say yes.","Mention how you handled people who resisted.","Result should be a changed behavior or decision beyond your team."],ask:""},
+s_tradeoff:{t:"Hard tradeoff with incomplete data",pts:["State options, criteria, what data you had and lacked, how you decided.","Show how you de-risked and how you'd know if it was wrong.","Show reversibility awareness."],ask:""},
+s_strategy:{t:"Driving a technical strategy",pts:["Describe the diagnosis (what was wrong), guiding policy (what you chose), and coherent actions (how you executed).","Show how you got buy-in and handled change over quarters.","Result: durable improvement, not a one-off fix."],ask:""},
+s_difficult:{t:"Difficult teammate or underperformance",pts:["Show empathy plus directness: early conversation, clear expectations, support, and escalation when needed.","Focus on what you did and the outcome for the person and team."],ask:""},
+s_impact:{t:"Business and customer impact",pts:["Link technical work to revenue, cost, reliability, adoption or user satisfaction with numbers.","Show you understood the business problem before choosing the solution."],ask:""},
+s_incident:{t:"Production incident ownership",pts:["Timeline: detection, mitigation, root cause, fix, prevention.","Highlight calm leadership, communication, and the systemic follow-ups (blameless).","Quantify impact and improvement afterward."],ask:""},
+s_pushback:{t:"Pushing back on leadership",pts:["Show you gathered evidence, offered alternatives, and respected the final call.","Explain how you stayed credible and protected the relationship.","Outcome: better decision or a safer plan."],ask:""},
+whystaff:{t:"Why Staff?",pts:["Frame around impact and scope you already operate at, not title or pay.","Give 2 pieces of evidence that you already perform at Staff level.","Show what you want next: broader problems, shaping direction."],ask:""},
+vision:{t:"Technical vision and strategy",pts:["Be ready to describe how you decide direction: diagnose, set guiding principles, pick a few coherent actions.","Show examples of saying no.","Connect strategy to business goals."],ask:""},
+sponsor:{t:"Sponsorship and networking",pts:["Identify senior people who know your work and can speak for it.","Make your impact visible through writing, demos and updates.","Build relationships before you need them."],ask:""},
+writing:{t:"Writing as leverage",pts:["Design docs, RFCs and strategy docs scale your influence.","Collect your best 3 and the outcome each produced.","Be ready to describe how feedback changed the doc."],ask:""},
+quantify:{t:"Quantify your stories",pts:["Add numbers: latency, cost, adoption, time saved, incidents avoided, revenue.","If you lack exact numbers, give honest estimates with ranges and sources.","State scope: team count, user count, duration.","Ask: what would this look like at 3x the scope?"],ask:""},
+ai:{t:"AI-specific stories",pts:["Quality regressions or hallucinations: how you detected, mitigated, and added evals/guardrails.","Driving adoption of AI approaches: change management, skepticism, training.","Ethics/safety: a time you raised a concern and what changed.","Build vs buy and cost/quality tradeoffs with numbers."],ask:""},
+mock:{t:"Behavioral mock checklist",pts:["Ask your partner to interrupt with probes: 'what was YOUR role?', 'what would you do differently?'","Time each answer to 2-3 minutes.","Ask for feedback on level signals: scope, influence, ambiguity, judgment.","Record, review filler words and missing results.","Fix the top 3 themes before the next mock."],ask:""},
+rest:{t:"Rest and consolidate",pts:["Skim story bank once. Sleep and breaks improve recall.","Write what improved since last week."],ask:""},
+techdebt:{t:"Tech debt vs features",pts:["Show a framework: quantify cost of debt (incidents, velocity), pitch it in business terms, bundle with features where possible.","Show a time you got investment approved and the result."],ask:""},
+prioritize:{t:"Deciding what to work on",pts:["Explain your prioritization: impact, urgency, risk, leverage, alignment with org goals.","Show how you say no and communicate it."],ask:""},
+consensus:{t:"Building consensus on a contentious design",pts:["Show pre-wiring (1:1s), a written proposal with alternatives, open review, decision record, and disagree-and-commit."],ask:""},
+crossfn:{t:"Cross-functional partnership",pts:["Show you understood PM/design/legal/security goals and found win-win scope.","Give an example of translating technical risk into business terms."],ask:""},
+ethics:{t:"Responsible AI",pts:["Pick a real situation: bias, privacy, safety or misuse risk.","Show how you raised it, the options, what you changed, and the metric or policy that resulted."],ask:""},
+buildbuy:{t:"Build vs buy and cost tradeoffs",pts:["Criteria: differentiation, time to market, operating cost, lock-in, security.","Share numbers and what you'd revisit."],ask:""},
+company:{t:"Company research and tailoring",pts:["For each target: values, products, tech stack, level expectations, recent news.","Map 3 stories to each value.","Prepare 'why this company' with specific reasons beyond brand."],ask:""},
+questions:{t:"Questions to ask interviewers",pts:["How is Staff impact evaluated here?","What are the biggest technical risks in the next year?","How are technical decisions made across teams?","What does success look like in the first 6 months?","What would make someone at this level struggle here?"],ask:""},
+resume:{t:"Resume and LinkedIn for Staff",pts:["Each bullet: scope + action + measurable outcome.","Lead with cross-team and org-level impact.","Cut tool lists; show leadership, strategy, mentoring."],ask:""},
+intro:{t:"Tell me about yourself (2 minutes)",pts:["Present: what you do and the scope you operate at.","Past: 2 highlights that show growth.","Future: why this role and what you'll bring.","Rehearse until natural; record it."],ask:""},
+weakness:{t:"Weakness and feedback",pts:["Choose a real, non-fatal weakness.","Show specific steps you've taken and evidence of progress.","Avoid disguised strengths ('I work too hard')."],ask:""},
+leaving:{t:"Why are you leaving?",pts:["Be positive and forward-looking: seeking broader scope or a new problem space.","Never trash your current company."],ask:""},
+probes:{t:"Handling follow-up probes",pts:["Expect: 'What was your role?', 'What did others disagree with?', 'What would you change?'","Stay specific; admit uncertainty; never invent details.","Bridge back to impact."],ask:""},
+negot:{t:"Negotiation basics",pts:["Get the total compensation picture (base, equity, bonus, refreshers) and level.","Don't anchor first if you can avoid it; use competing offers and market data.","Be collaborative, ask for what you want with reasons, and keep it professional.","Negotiate level as well as pay."],ask:""}
+};
+
+/* Day mappings: [week][day] -> key */
+const CODE_MAP=[
+["big","hash","prefix","twoptr","twoptr","stack","review"],
+["mono","window","window","bsearch","bsans","bsans","mock"],
+["ll","llfast","lru","llfast","tree","tree","bfs"],
+["tree","bst","tree","trie","heap","twoheaps","review"],
+["back","back","back","grid","multi","topo","uf"],
+["dijk","mst","graph","dp1","dp1","dp1","review"],
+["knap","dp2","dpstr","dp2","greedy","greedy","review"],
+["interval","interval","matrix","matrix","bits","design","mock"],
+["ai_attn","ai_bpe","ai_sample","ai_knn","ai_async","ai_stream","review"],
+["mix","mix","mix","mix","mix","mix","mock"],
+["review","mock","mix","mix","mock","review","taper"],
+["design","graph","dp2","mock","heap","mock","taper"],
+["review","mock","review","taper","taper","taper"]];
+const DES_MAP=[
+["framework","net","lb","cache","db","estimate","mock"],
+["repl","cap","queue","api","ratelimit","chash","mock"],
+["kv","feed","chat","notif","typeahead","storage","mock"],
+["raft","txn","idem","es","stream","obs","mock"],
+["llmserve","vllm","gpu","vec","rag","chunk","mock"],
+["eval","agents","guard","ftrag","mlplat","monitor","mock"],
+["recsys","searchrank","ads","fraud","moder","semcache","mock"],
+["tradeoff","docs","ha","sec","cost","migrate","mock"],
+["agentic","voice","docproc","datapl","evalplat","versioning","mock"],
+["mock","mock","mock","mock","mock","mock","mock"],
+["review","mock","mock","mock","mock","mock","review"],
+["mock","mock","mock","mock","mock","mock","review"],
+["review","review","review","mock","review","review"]];
+const BEH_MAP=[
+["staffrole","archetype","star","rubric","inventory","inventory","inventory"],
+["s_lead","s_amb","s_conf","s_fail","s_mentor","s_infl","mock"],
+["s_tradeoff","s_strategy","s_difficult","s_impact","s_incident","s_pushback","mock"],
+["whystaff","vision","sponsor","writing","quantify","quantify","mock"],
+["quantify","s_lead","quantify","ai","ai","mock","rest"],
+["s_infl","s_pushback","techdebt","prioritize","consensus","s_mentor","mock"],
+["crossfn","ai","ethics","buildbuy","buildbuy","s_fail","mock"],
+["company","company","questions","company","rubric","mock","rest"],
+["resume","intro","weakness","leaving","archetype","mock","rest"],
+["mock","probes","probes","probes","mock","rubric","rest"],
+["mock","s_fail","probes","probes","mock","questions","rest"],
+["mock","intro","probes","mock","quantify","negot","rest"],
+["quantify","mock","questions","rest","negot","rest"]];
+
+function noteFor(tk,wi,di){
+  const map={code:CODE_MAP,des:DES_MAP,beh:BEH_MAP}[tk],lib={code:CODE,des:DES,beh:BEH}[tk];
+  const key=(map[wi]||[])[di];return key&&lib[key]?{key,tk,n:lib[key]}:null;
+}
+
+/* ===== Mind maps ===== */
+const MAPS={
+code:{title:"Coding patterns",t:["Coding patterns",
+ ["Arrays & strings",["Hashing: seen set, counts, grouping"],["Prefix sums"],["Two pointers"],["Sliding window"],["Intervals"],["Matrix"]],
+ ["Searching",["Binary search"],["Search on the answer"],["Rotated arrays, peaks"]],
+ ["Linear structures",["Stack"],["Monotonic stack"],["Linked list, fast/slow"],["Heap, top K"],["Design: LRU, O(1) sets"]],
+ ["Trees",["DFS recursion"],["BFS level order"],["BST: inorder sorted"],["Trie: prefix"]],
+ ["Graphs",["BFS / DFS, grids"],["Topological sort"],["Union-Find"],["Dijkstra, MST"]],
+ ["Search & optimize",["Backtracking"],["1-D DP"],["2-D DP, knapsack"],["Greedy"]],
+ ["Bits & math",["XOR, n & (n-1)"],["Fast power"]]]},
+sd:{title:"System design",t:["System design",
+ ["Process",["Requirements"],["Estimation"],["API"],["Data model"],["Deep dives"],["Tradeoffs"]],
+ ["Building blocks",["Load balancer"],["Cache"],["CDN"],["SQL / NoSQL"],["Queue / log"]],
+ ["Scale",["Replication"],["Sharding"],["Consistent hashing"],["Rate limiting"]],
+ ["Correctness",["CAP / PACELC"],["Isolation levels"],["Consensus: Raft"],["Idempotency, retries"],["Event sourcing / CQRS"]],
+ ["Operate",["SLOs, error budgets"],["Metrics, logs, traces"],["Multi-region, DR"],["Security, tenancy"],["Cost"]],
+ ["Classic designs",["Feed"],["Chat"],["Notifications"],["Typeahead"],["Object storage"]]]},
+ai:{title:"AI systems",t:["AI systems",
+ ["Serving",["Prefill vs decode"],["KV cache"],["Continuous batching"],["Quantization, GPUs"]],
+ ["Retrieval",["Embeddings"],["ANN: HNSW, IVF"],["Chunking"],["Hybrid + rerank"]],
+ ["Agents",["Tools and schemas"],["Planning loop"],["Memory"],["Guardrails, injection"]],
+ ["Quality",["Eval sets"],["LLM-as-judge"],["A/B tests"],["Drift monitoring"]],
+ ["Customize",["Prompting"],["RAG"],["Fine-tuning, LoRA"]],
+ ["Platform",["LLM gateway, routing"],["Caching, cost"],["Versioning, rollout"],["Multi-tenancy"]]]},
+beh:{title:"Staff behavioral",t:["Staff behavioral",
+ ["Signals",["Scope"],["Ambiguity"],["Influence"],["Judgment"],["Multiplier effect"]],
+ ["Story themes",["Cross-team leadership"],["Conflict"],["Failure"],["Mentoring"],["Strategy"],["Incident"]],
+ ["Method",["STAR: 60% action"],["Quantify results"],["2-3 min answers"],["Headline in 15 sec"]],
+ ["Prep",["Story bank (8-10)"],["Company rubric"],["Mock interviews"],["Questions to ask"]],
+ ["Close",["Level calibration"],["Negotiation"],["Rest and sleep"]]]}
+};
+
+</script>
+<script>
+/* ===== App ===== */
+const TRACKS=[{k:"code",n:"LeetCode + AI coding",c:"var(--code)",m:75},{k:"des",n:"System design",c:"var(--des)",m:45},{k:"beh",n:"Behavioral + Staff mindset",c:"var(--beh)",m:30}];
+const KEY="staff-prep-90-v1";
+let mem={};
+const store={
+  get(){try{const s=localStorage.getItem(KEY);return s?JSON.parse(s):mem}catch(e){return mem}},
+  set(v){mem=v;try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+};
+let state=Object.assign({done:{},flag:{},notes:{},open:{},start:null,tab:"plan",w:0,d:0,map:"code"},store.get());
+let lib={tk:"code",q:""};
+const save=()=>store.set(state);
+
+/* flatten days */
+const DAYS=[];
+WEEKS.forEach((W,wi)=>{for(let di=0;di<7;di++){if(!W.code[di])continue;DAYS.push({n:DAYS.length+1,wi,di})}});
+const dayObj=(wi,di)=>{const W=WEEKS[wi];return{code:W.code[di],des:W.des[di],beh:W.beh[di]}};
+const dayNo=(wi,di)=>DAYS.findIndex(x=>x.wi===wi&&x.di===di)+1;
+
+/* items for a day/track */
+function items(wi,di,tk){
+  const o=dayObj(wi,di)[tk];const out=[];
+  if(tk==="code"){
+    out.push({id:"L",t:"Learn: "+o.h});
+    o.p.forEach((p,i)=>out.push({id:"P"+i,p}));
+  }else if(tk==="des"){
+    out.push({id:"L",t:"Study the resources below"});
+    out.push({id:"D",t:o.n});
+  }else{
+    out.push({id:"L",t:"Read / watch the resources below"});
+    out.push({id:"D",t:o.n});
+  }
+  return out;
+}
+const iid=(wi,di,tk,id)=>`${wi}.${di}.${tk}.${id}`;
+function dayProg(wi,di,tkFilter){
+  let t=0,d=0;
+  TRACKS.forEach(tr=>{if(tkFilter&&tr.k!==tkFilter)return;items(wi,di,tr.k).forEach(it=>{t++;if(state.done[iid(wi,di,tr.k,it.id)])d++})});
+  return{t,d};
+}
+function weekProg(wi){let t=0,d=0;for(let di=0;di<WEEKS[wi].code.length;di++){const p=dayProg(wi,di);t+=p.t;d+=p.d}return{t,d}}
+function allProg(tk){let t=0,d=0;WEEKS.forEach((W,wi)=>{for(let di=0;di<W.code.length;di++){const p=dayProg(wi,di,tk);t+=p.t;d+=p.d}});return{t,d}}
+const pct=p=>p.t?Math.round(100*p.d/p.t):0;
+
+/* dates */
+function todayIdx(){
+  if(!state.start)return -1;
+  const s=new Date(state.start+"T00:00:00"),n=new Date();n.setHours(0,0,0,0);
+  return Math.round((n-s)/86400000);
+}
+function dateOf(n){if(!state.start)return "";const d=new Date(state.start+"T00:00:00");d.setDate(d.getDate()+n-1);return d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})}
+
+/* links */
+function probUrl(s){return s==="neetcode-150"?"https://neetcode.io/practice":"https://leetcode.com/problems/"+s+"/"}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const KL={read:"Read",watch:"Watch",visual:"Visual",book:"Book",practice:"Practice"};
+const chip=r=>`<a class="chip" href="${esc(r.u)}" target="_blank" rel="noopener"><span class="k ${r.k}">${KL[r.k]}</span>${esc(r.t)}</a>`;
+
+/* ===== Renderers ===== */
+function render(){
+  document.getElementById("start").value=state.start||"";
+  const a=allProg();document.getElementById("pctAll").textContent=pct(a)+"%";document.getElementById("barAll").style.width=pct(a)+"%";
+  const net=document.getElementById("net");
+  net.innerHTML=navigator.onLine?'<i></i>Online':'<i></i>Offline: notes, cheat sheets and mind maps still work';
+  document.body.classList.toggle("offline",!navigator.onLine);
+  const tabs=[["plan","Daily plan"],["revision","Revision sheet"],["library","Cheat sheets"],["maps","Mind maps"],["overview","Overview"],["resources","Links"],["playbook","Playbook"]];
+  document.getElementById("tabs").innerHTML=tabs.map(([k,n])=>`<button class="${state.tab===k?"on":""}" data-tab="${k}">${n}</button>`).join("");
+  const app=document.getElementById("app");
+  if(state.tab==="plan")app.innerHTML=renderPlan();
+  else if(state.tab==="overview")app.innerHTML=renderOverview();
+  else if(state.tab==="revision")app.innerHTML=renderRevision();
+  else if(state.tab==="library")app.innerHTML=renderLibrary();
+  else if(state.tab==="maps")app.innerHTML=renderMaps();
+  else if(state.tab==="resources")app.innerHTML=renderResources();
+  else app.innerHTML=renderPlaybook();
+}
+
+function renderPlan(){
+  let side="",lastPh=-1;
+  WEEKS.forEach((W,wi)=>{
+    if(W.phase!==lastPh){side+=`<div class="ph">${esc(PHASES[W.phase].n)}</div>`;lastPh=W.phase}
+    const p=weekProg(wi);
+    side+=`<button class="wbtn ${wi===state.w?"on":""}" data-w="${wi}"><div class="wt">Week ${wi+1}: ${esc(W.title)}</div><div class="wm"><span>Days ${dayNo(wi,0)}-${dayNo(wi,W.code.length-1)}</span><span>${pct(p)}%</span></div><div class="pbar"><i style="width:${pct(p)}%"></i></div></button>`;
+  });
+  const W=WEEKS[state.w];if(state.d>=W.code.length)state.d=W.code.length-1;
+  const wi=state.w,di=state.d,o=dayObj(wi,di),n=dayNo(wi,di),ti=todayIdx()+1;
+  const dbtns=W.code.map((_,i)=>{const p=dayProg(wi,i);const nn=dayNo(wi,i);return `<button class="dbtn ${i===di?"on":""} ${p.d===p.t?"done":""} ${nn===ti?"today":""}" data-d="${i}">Day ${nn}</button>`}).join("");
+  const cards=TRACKS.map(tr=>{
+    const x=o[tr.k],its=items(wi,di,tr.k),done=its.filter(it=>state.done[iid(wi,di,tr.k,it.id)]).length;
+    const lis=its.map(it=>{
+      const id=iid(wi,di,tr.k,it.id),ch=!!state.done[id];
+      const label=it.p?`<a href="${probUrl(it.p.s)}" target="_blank" rel="noopener"><b>${esc(it.p.n)}</b></a><span class="dif ${it.p.d}">${{E:"Easy",M:"Medium",H:"Hard"}[it.p.d]}</span>`:esc(it.t);
+      const fl=it.p?`<button class="flag ${state.flag[id]?"on":""}" data-flag="${id}" title="Mark as 'revisit' (goes to your Revision sheet)">&#9873;</button>`:"";
+      const fn=(it.p&&state.flag[id])?`<textarea class="fnote" data-note="${id}" placeholder="What tripped you up? One-line fix for next time.">${esc(state.notes[id]||"")}</textarea>`:"";
+      return `<li class="${ch?"done":""}" style="flex-wrap:wrap"><input type="checkbox" id="${id}" data-id="${id}" ${ch?"checked":""}><label for="${id}">${label}</label>${fl}${fn}</li>`;
+    }).join("");
+    const res=(x.r&&x.r.length)?`<div class="resh">Online resources</div><div class="res">${x.r.map(chip).join("")}</div>`:"";
+    const nf=noteFor(tr.k,wi,di);const nk=`${wi}.${di}.${tr.k}`;
+    const nt=nf?`<details class="nt" data-nk="${nk}" ${state.open[nk]?"open":""}><summary>Offline notes: ${esc(nf.n.t)}</summary><div class="nb">${noteBody(nf.tk,nf.n)}</div></details>`:"";
+    return `<section class="card" style="--tc:${tr.c}"><div class="top"><span class="tr">${tr.n}</span><span class="mins">~${tr.m} min · ${done}/${its.length}</span></div><h4>${esc(x.h)}</h4>${tr.k==="code"?`<p class="note">${esc(x.n)}</p>`:""}<ul class="items">${lis}</ul>${nt}${res}</section>`;
+  }).join("");
+  const prevOk=n>1,nextOk=n<DAYS.length;
+  return `<div class="layout"><aside>${side}</aside><main>
+    <div class="weekhead"><div class="kick">${esc(PHASES[W.phase].n)} · Week ${wi+1} of ${WEEKS.length}</div><h2>${esc(W.title)}</h2><p>${esc(W.goal)}</p></div>
+    <div class="days">${dbtns}</div>
+    <div class="dayhead"><h3>Day ${n} of 90</h3><span class="dd">${dateOf(n)}</span></div>
+    <div class="grid">${cards}</div>
+    <div class="nav2"><button class="btn" data-go="${n-1}" ${prevOk?"":"disabled"}>← Previous day</button><button class="btn primary" data-go="${n+1}" ${nextOk?"":"disabled"}>Next day →</button></div>
+  </main></div>`;
+}
+
+function renderOverview(){
+  const stats=TRACKS.map(tr=>{const p=allProg(tr.k);return `<div class="stat" style="--tc:${tr.c}"><div class="n">${pct(p)}%</div><div class="l">${tr.n} · ${p.d}/${p.t} items</div><div class="pbar" style="margin-top:8px"><i style="width:${pct(p)}%"></i></div></div>`}).join("");
+  const heat=DAYS.map(x=>{const p=dayProg(x.wi,x.di),r=p.t?p.d/p.t:0;const lv=r===0?0:r<.5?1:r<1?2:3;return `<div class="cell" data-p="${lv}" data-w="${x.wi}" data-d="${x.di}" title="Day ${x.n}: ${WEEKS[x.wi].title}">${x.n}</div>`}).join("");
+  const phases=PHASES.map(p=>`<div class="phase" style="--pc:${p.c}"><h3>${p.n}</h3><div class="w">${p.w}</div><p style="margin:6px 0 0">${p.t}</p></div>`).join("");
+  let totalProb=0;WEEKS.forEach((W,wi)=>W.code.forEach(c=>totalProb+=c.p.length));
+  return `<div class="layout" style="grid-template-columns:1fr"><main style="max-width:1080px;margin:0 auto">
+    <h2 style="font-size:28px">Your progress</h2>
+    <div class="stats">${stats}</div>
+    <h3>90-day map</h3><p style="color:var(--mute);margin:4px 0">Each square is a day. Click to open. Darker green means more done.</p>
+    <div class="heat">${heat}</div>
+    <h3>The five phases</h3><div class="phases">${phases}</div>
+    <h3>At a glance</h3>
+    <p class="prose">${DAYS.length} days · ${totalProb} coding items (Python) · ${WEEKS.reduce((a,W)=>a+W.des.length,0)} system design lessons · ${WEEKS.reduce((a,W)=>a+W.beh.length,0)} behavioral sessions · weight about 50% coding / 30% design / 20% behavioral.</p>
+    <button class="btn" id="reset">Reset all progress</button>
+  </main></div>`;
+}
+
+function collectResources(){
+  const m=new Map();
+  WEEKS.forEach((W,wi)=>{
+    ["code","des","beh"].forEach(tk=>W[tk].forEach((o,di)=>(o.r||[]).forEach(r=>{
+      const key=r.u;if(!m.has(key))m.set(key,{...r,tracks:new Set(),first:dayNo(wi,di)});m.get(key).tracks.add(tk)
+    })))
+  });
+  return [...m.values()];
+}
+let rf={track:"all",kind:"all",q:""};
+function renderResources(){
+  const all=collectResources().filter(r=>(rf.track==="all"||r.tracks.has(rf.track))&&(rf.kind==="all"||r.k===rf.kind)&&(!rf.q||r.t.toLowerCase().includes(rf.q.toLowerCase())));
+  const sel=(id,opts,val)=>`<select id="${id}" class="btn">${opts.map(([v,l])=>`<option value="${v}" ${v===val?"selected":""}>${l}</option>`).join("")}</select>`;
+  const list=all.map(r=>`<a class="ritem" href="${esc(r.u)}" target="_blank" rel="noopener"><span class="k ${r.k}">${KL[r.k]}</span><span>${esc(r.t)}</span><span class="rw">first used Day ${r.first}</span></a>`).join("");
+  return `<div class="layout" style="grid-template-columns:1fr"><main style="max-width:1080px;margin:0 auto">
+    <h2 style="font-size:28px">Every resource in the plan</h2>
+    <div class="filters"><input id="rq" placeholder="Search resources" value="${esc(rf.q)}">
+    ${sel("rtrack",[["all","All tracks"],["code","Coding"],["des","System design"],["beh","Behavioral"]],rf.track)}
+    ${sel("rkind",[["all","All types"],["read","Read"],["watch","Watch"],["visual","Visual"],["book","Book"],["practice","Practice"]],rf.kind)}
+    <span style="color:var(--mute);font-size:13px">${all.length} resources</span></div>
+    <div class="reslist">${list||"<p>No matches.</p>"}</div>
+    <p style="color:var(--mute);font-size:12px;margin-top:18px">YouTube links open a search for the topic, so they never go stale. Pick the top result from a channel you like (NeetCode, ByteByteGo, William Fiset, Karpathy).</p>
+  </main></div>`;
+}
+
+function renderPlaybook(){
+  return `<div class="layout" style="grid-template-columns:1fr"><main class="prose" style="margin:0 auto;max-width:78ch">
+  <h2 style="font-size:28px">Playbook: how to use this plan</h2>
+  <div class="callout"><b>Daily rhythm (about 2.5 hours):</b> 75 min coding, 45 min system design, 30 min behavioral. Do the coding block when you're freshest. If you only have 90 minutes, do coding plus whichever of the other two you've neglected most this week.</div>
+  <h3>How Staff loops differ from Senior loops</h3>
+  <p><b>Coding</b> is mostly a gate: you need to pass it, but you rarely win the offer on it. For AI roles it also includes practical rounds (implement attention, a tokenizer, a rate limiter, retrieval). <b>System design</b> is where level is decided: interviewers want requirements-driven design, explicit tradeoffs, failure modes, cost, evaluation and a roadmap, not just boxes and arrows. <b>Behavioral</b> tests scope, influence without authority, handling ambiguity and judgement. Your stories should read like they belong to someone running a multi-team problem.</p>
+  <h3>Three rules for the LeetCode half</h3>
+  <p><b>1. Pattern first, problem second.</b> Before coding, say the pattern aloud (two pointers, BFS, DP). <b>2. Time-box.</b> If stuck for 25 minutes, read the solution, then redo it the next day from a blank file. <b>3. Keep a Struggle Log.</b> Problem, pattern, what went wrong, one-line fix. Redo entries after 3 days, 1 week and 3 weeks (spaced repetition). That log is worth more than raw problem count.</p>
+  <h3>Every interview answer: the same loop</h3>
+  <p>Clarify the problem. State a brute force and its cost. Improve it and name the idea. Code it. Test with an example and an edge case. State time and space complexity. In system design: requirements, scale math, API, data model, high-level design, deep dives, tradeoffs, failure modes, evaluation and metrics.</p>
+  <h3>The system design journal</h3>
+  <p>After every design day, write 5 lines: what I covered, what I skipped, what the reference did that I didn't, the tradeoff I'd defend, one number I should remember. Re-read weekly.</p>
+  <h3>Behavioral: the story bank</h3>
+  <p>Build 8 to 10 stories, each in STAR format with a number. Make each story flexible so it can answer several questions (conflict, ambiguity, failure, influence, mentoring, strategy). For Staff, spend at least half of each answer on <i>why</i> you chose the approach and how you brought other people along. If you've written substantial design docs or RFCs that changed how multiple teams worked, those are some of your strongest Staff-level stories.</p>
+  <h3>Video, visual and book picks (if you only pick a few)</h3>
+  <p><b>Coding:</b> NeetCode roadmap and videos; VisuAlgo for animation; William Fiset for graphs. <b>Design:</b> ByteByteGo videos, Hello Interview, the System Design Primer, and Kleppmann's DDIA for depth. <b>AI systems:</b> Karpathy's Intro to LLMs, Jay Alammar's Illustrated Transformer, Chip Huyen's AI Engineering, Eugene Yan and Hamel Husain on evals. <b>Staff mindset:</b> StaffEng.com and The Staff Engineer's Path.</p>
+  <h3>When you fall behind</h3>
+  <p>You will. Don't try to catch up by doubling days. Cut the Hard problems and stretch items first, keep the mocks, and shift the start date. Consistency beats intensity over 90 days.</p>
+  <div class="callout"><b>Progress is saved in this browser.</b> Open this file in the same browser each time and your checkmarks will be there. Clearing site data or switching browsers resets them.</div>
+  </main></div>`;
+}
+
+/* ===== Offline notes rendering ===== */
+function noteBody(tk,n){
+  const ul=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+  if(tk==="code")return `<h5>When to use</h5><p>${esc(n.w)}</p><h5>Complexity</h5><p>${esc(n.c)}</p><h5>Python template</h5><pre>${esc(n.tpl)}</pre><h5>Pitfalls and tips</h5>${ul(n.tips)}`;
+  return `<h5>Key points</h5>${ul(n.pts)}${n.nums?`<h5>Numbers to remember</h5><p>${esc(n.nums)}</p>`:""}${n.ask?`<h5>What interviewers probe</h5><p>${esc(n.ask)}</p>`:""}`;
+}
+const TRN={code:"Coding",des:"System design",beh:"Behavioral"};
+const TRC={code:"var(--code)",des:"var(--des)",beh:"var(--beh)"};
+
+function revisionData(){
+  const out={code:[],des:[],beh:[]},seen=new Set();let total=0,unlocked=0;
+  DAYS.forEach(x=>{
+    ["code","des","beh"].forEach(tk=>{
+      const nf=noteFor(tk,x.wi,x.di);if(!nf)return;
+      const p=dayProg(x.wi,x.di,tk);const k=tk+":"+nf.key;
+      if(!seen.has(k)){total++}
+      if(p.t&&p.d===p.t&&!seen.has(k)){seen.add(k);unlocked++;out[tk].push({...nf,day:x.n})}
+    });
+  });
+  const flagged=[];
+  Object.keys(state.flag).forEach(id=>{
+    if(!state.flag[id])return;const[w,d,tk,pid]=id.split(".");
+    const o=WEEKS[+w]&&WEEKS[+w].code[+d];if(!o)return;const pr=o.p[+pid.slice(1)];if(!pr)return;
+    flagged.push({id,day:dayNo(+w,+d),name:pr.n,s:pr.s,dif:pr.d,note:state.notes[id]||"",key:(CODE_MAP[+w]||[])[+d]});
+  });
+  flagged.sort((a,b)=>a.day-b.day);
+  return{out,flagged,total,unlocked};
+}
+function renderRevision(){
+  const R=revisionData();
+  const secs=["code","des","beh"].map(tk=>{
+    const items=R.out[tk];
+    const cards=items.map(it=>`<div class="rcard" style="--tc:${TRC[tk]}"><h4>${esc(it.n.t)}</h4><div class="src">Unlocked on Day ${it.day}</div><div class="nb">${noteBody(tk,it.n)}</div></div>`).join("");
+    return `<div class="rsec"><h3>${TRN[tk]} notes</h3><span>${items.length} unlocked</span></div>${cards||'<div class="empty">Finish a day\'s '+TRN[tk].toLowerCase()+' tasks to unlock its notes here.</div>'}`;
+  }).join("");
+  const fl=R.flagged.map(f=>{const k=CODE[f.key];return `<div class="rcard" style="--tc:var(--code)"><h4><a href="${probUrl(f.s)}" target="_blank" rel="noopener">${esc(f.name)}</a> <span class="dif ${f.dif}">${{E:"Easy",M:"Medium",H:"Hard"}[f.dif]}</span></h4><div class="src">Day ${f.day}${k?" · pattern: "+esc(k.t):""} · redo on Day ${f.day+3}, ${f.day+7}, ${f.day+21}</div>${f.note?`<p style="margin:6px 0 0"><b>Note:</b> ${esc(f.note)}</p>`:""}</div>`}).join("");
+  return `<div class="layout" style="grid-template-columns:1fr"><main style="max-width:900px;margin:0 auto">
+   <h2 style="font-size:28px">Your revision sheet</h2>
+   <p style="color:var(--mute);max-width:70ch">This builds itself. When you complete all tasks in a day's block, that block's cheat sheet is added here (once per topic). Flag problems with the red flag in the daily plan and they appear in your Struggle Log below. Works fully offline.</p>
+   <div class="row noprint"><button class="btn primary" id="dlmd">Download as Markdown</button><button class="btn" id="print">Print / save as PDF</button><span style="color:var(--mute);font-size:13px">${R.unlocked} of ${R.total} topic notes unlocked</span></div>
+   <div class="rsec"><h3>Struggle log</h3><span>${R.flagged.length} flagged</span></div>
+   ${fl||'<div class="empty">Nothing flagged yet. In the daily plan, click the flag next to any problem that was hard.</div>'}
+   ${secs}
+  </main></div>`;
+}
+function revisionMarkdown(){
+  const R=revisionData();let m=`# My Staff AI Engineer revision sheet\n\nGenerated ${new Date().toLocaleDateString()}\n\n## Struggle log\n\n`;
+  if(!R.flagged.length)m+="_Nothing flagged yet._\n\n";
+  R.flagged.forEach(f=>{m+=`- **${f.name}** (${{E:"Easy",M:"Medium",H:"Hard"}[f.dif]}, Day ${f.day}) https://leetcode.com/problems/${f.s}/\n${f.note?`  - Note: ${f.note}\n`:""}`});
+  ["code","des","beh"].forEach(tk=>{
+    m+=`\n## ${TRN[tk]} notes\n\n`;
+    R.out[tk].forEach(it=>{
+      const n=it.n;m+=`### ${n.t}\n\n`;
+      if(tk==="code"){m+=`**When to use:** ${n.w}\n\n**Complexity:** ${n.c}\n\n\`\`\`python\n${n.tpl}\n\`\`\`\n\n${n.tips.map(t=>"- "+t).join("\n")}\n\n`}
+      else{m+=n.pts.map(t=>"- "+t).join("\n")+"\n\n";if(n.nums)m+=`**Numbers:** ${n.nums}\n\n`;if(n.ask)m+=`**Probed:** ${n.ask}\n\n`}
+    });
+  });
+  return m;
+}
+function download(name,text){
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/markdown"}));a.download=name;document.body.appendChild(a);a.click();a.remove();
+}
+
+function renderLibrary(){
+  const lb={code:CODE,des:DES,beh:BEH}[lib.tk];
+  const q=lib.q.toLowerCase();
+  const cards=Object.keys(lb).filter(k=>!q||JSON.stringify(lb[k]).toLowerCase().includes(q)).map(k=>`<details class="nt" style="--tc:${TRC[lib.tk]}"><summary>${esc(lb[k].t)}</summary><div class="nb">${noteBody(lib.tk,lb[k])}</div></details>`).join("");
+  const seg=["code","des","beh"].map(t=>`<button class="btn ${lib.tk===t?"on":""}" data-lib="${t}">${TRN[t]}</button>`).join("");
+  return `<div class="layout" style="grid-template-columns:1fr"><main style="max-width:900px;margin:0 auto">
+   <h2 style="font-size:28px">Cheat sheet library</h2>
+   <p style="color:var(--mute)">Every pattern, design concept and behavioral guide in the plan, available offline. Python templates for coding.</p>
+   <div class="seg">${seg}</div><div class="filters"><input id="lq" placeholder="Search this library" value="${esc(lib.q)}"></div>
+   ${cards||"<p>No matches.</p>"}</main></div>`;
+}
+
+/* mind map */
+function layoutMap(root){
+  const rowH=30,gap=46;const depthW=[];
+  (function measure(n,d){const w=n[0].length*7.2+24;depthW[d]=Math.max(depthW[d]||0,w);n.slice(1).forEach(c=>measure(c,d+1))})(root,0);
+  const xs=[];let acc=10;depthW.forEach((w,i)=>{xs[i]=acc;acc+=w+gap});
+  let next=14;const nodes=[],edges=[];
+  function place(n,d,br){
+    const w=n[0].length*7.2+24;const kids=n.slice(1);
+    let y;const me={label:n[0],d,x:xs[d],w:depthW[d],br};
+    if(!kids.length){y=next;next+=rowH}
+    else{const ks=kids.map((c,i)=>place(c,d+1,d===0?i:br));y=(ks[0].y+ks[ks.length-1].y)/2;ks.forEach(k=>edges.push({a:me,b:k}))}
+    me.y=y;nodes.push(me);return me;
+  }
+  place(root,0,-1);
+  return{nodes,edges,W:acc-gap+10,H:next+10};
+}
+const BRC=["#2f5d50","#3b6ea5","#b45309","#7c3a6b","#0f766e","#b91c1c","#6d4c1f"];
+function mapSvg(root){
+  const L=layoutMap(root);
+  const e=L.edges.map(({a,b})=>{const x1=a.x+a.w,y1=a.y,x2=b.x,y2=b.y,mx=(x1+x2)/2;return `<path d="M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${BRC[b.br%BRC.length]}" stroke-opacity=".55" stroke-width="1.6"/>`}).join("");
+  const n=L.nodes.map(o=>{const c=o.d===0?"#201c17":BRC[o.br%BRC.length];const fill=o.d===0?c:o.d===1?c:"#fff";const tc=o.d<=1?"#fff":"#201c17";
+    return `<g><rect x="${o.x}" y="${o.y-12}" width="${o.w}" height="24" rx="8" fill="${fill}" stroke="${c}" stroke-width="1.4"/><text x="${o.x+o.w/2}" y="${o.y+4.5}" text-anchor="middle" font-size="12.5" fill="${tc}" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-weight="${o.d<=1?700:500}">${esc(o.label)}</text></g>`}).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}">${e}${n}</svg>`;
+}
+function renderMaps(){
+  const seg=Object.keys(MAPS).map(k=>`<button class="btn ${state.map===k?"on":""}" data-map="${k}">${MAPS[k].title}</button>`).join("");
+  return `<div class="layout" style="grid-template-columns:1fr"><main style="max-width:1200px;margin:0 auto">
+   <h2 style="font-size:28px">Mind maps</h2><p style="color:var(--mute)">One-page overviews to skim before sleep or before an interview. Scroll sideways if needed.</p>
+   <div class="seg">${seg}<button class="btn noprint" id="print">Print / save as PDF</button></div>
+   <div class="maps">${mapSvg(MAPS[state.map].t)}</div></main></div>`;
+}
+
+/* ===== Events ===== */
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-tab],[data-w],[data-d],[data-go],[data-flag],[data-lib],[data-map],#todayBtn,#reset,#dlmd,#print,.cell");if(!t)return;
+  if(t.dataset.flag){const id=t.dataset.flag;if(state.flag[id])delete state.flag[id];else state.flag[id]=1;save();const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(t.id==="dlmd"){download("staff-prep-revision-sheet.md",revisionMarkdown());return}
+  if(t.id==="print"){window.print();return}
+  if(t.dataset.lib){lib.tk=t.dataset.lib;render();return}
+  if(t.dataset.map){state.map=t.dataset.map;save();render();return}
+  if(t.dataset.tab){state.tab=t.dataset.tab}
+  else if(t.classList.contains("cell")){state.tab="plan";state.w=+t.dataset.w;state.d=+t.dataset.d}
+  else if(t.dataset.go){const n=+t.dataset.go;if(n<1||n>DAYS.length)return;const x=DAYS[n-1];state.w=x.wi;state.d=x.di}
+  else if(t.dataset.w!==undefined&&!t.dataset.d){state.w=+t.dataset.w;state.d=0}
+  else if(t.dataset.d!==undefined){state.d=+t.dataset.d}
+  else if(t.id==="todayBtn"){
+    if(!state.start){state.start=new Date().toISOString().slice(0,10)}
+    const n=Math.min(Math.max(todayIdx()+1,1),DAYS.length);const x=DAYS[n-1];state.tab="plan";state.w=x.wi;state.d=x.di;
+  }
+  else if(t.id==="reset"){if(confirm("Clear all progress?")){state.done={}}}
+  save();render();window.scrollTo(0,0);
+});
+document.addEventListener("toggle",e=>{const n=e.target.dataset&&e.target.dataset.nk;if(n){if(e.target.open)state.open[n]=1;else delete state.open[n];save()}},true);
+document.addEventListener("keydown",e=>{
+  if(state.tab!=="plan"||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+  const cur=dayNo(state.w,state.d);let n=cur;
+  if(e.key==="ArrowRight")n=cur+1;else if(e.key==="ArrowLeft")n=cur-1;else return;
+  if(n<1||n>DAYS.length)return;const x=DAYS[n-1];state.w=x.wi;state.d=x.di;save();render();window.scrollTo(0,0);
+});
+window.addEventListener("online",render);window.addEventListener("offline",render);
+document.addEventListener("change",e=>{
+  if(e.target.dataset&&e.target.dataset.note){state.notes[e.target.dataset.note]=e.target.value;save();return}
+  if(e.target.id==="start"){state.start=e.target.value||null;save();render();return}
+  if(e.target.dataset&&e.target.dataset.id){const id=e.target.dataset.id;if(e.target.checked)state.done[id]=1;else delete state.done[id];save();const y=window.scrollY;render();window.scrollTo(0,y);return}
+  if(e.target.id==="rtrack"){rf.track=e.target.value;render()}
+  if(e.target.id==="rkind"){rf.kind=e.target.value;render()}
+});
+document.addEventListener("input",e=>{
+  if(e.target.id==="lq"){lib.q=e.target.value;const p=e.target.selectionStart;render();const i=document.getElementById("lq");i.focus();i.setSelectionRange(p,p)}
+  if(e.target.id==="rq"){rf.q=e.target.value;const p=e.target.selectionStart;render();const i=document.getElementById("rq");i.focus();i.setSelectionRange(p,p)}
+});
+if(!state.start){state.start=new Date().toISOString().slice(0,10);save()}
+{const n=todayIdx()+1;if(n>=1&&n<=DAYS.length&&!Object.keys(state.done).length){const x=DAYS[n-1];state.w=x.wi;state.d=x.di}}
+render();
+</script>
+</body>
+</html>
