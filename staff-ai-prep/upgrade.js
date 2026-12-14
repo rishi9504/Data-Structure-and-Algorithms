@@ -124,5 +124,5 @@ document.addEventListener("change",async e=>{
   catch(err){alert(err.message)}finally{e.target.value=""}
  }
 });
-document.addEventListener("submit",e=>{if(e.target.id==="v2logout"&&(dirty||saving)){e.preventDefault();alert("Save your changes or export a backup before signing out.")}});
+document.addEventListener("submit",e=>{if(e.target.id==="v2logout"&&(dirty||saving)){e.preventDefault();if(saving){alert("A save is still in progress.");return}if(confirm("Unsaved changes. Export JSON first, or discard unsaved changes and sign out?")){dirty=false;clearTimeout(timer);e.target.submit()}}});
 render();
