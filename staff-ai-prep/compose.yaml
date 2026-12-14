@@ -1,0 +1,11 @@
+services:
+  prep:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8090:8000"
+    volumes:
+      - prep-data:/data
+volumes:
+  prep-data:
